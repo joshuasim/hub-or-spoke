@@ -1,0 +1,720 @@
+code,name,city,state,lat,lon,market,pax,n_dest
+ATL,Hartsfield-Jackson Atlanta International,Atlanta,GA,33.6367,-84.4281,30397,88599668,157
+DEN,Denver International,Denver,CO,39.8611,-104.6719,30325,75400450,190
+DFW,Dallas/Fort Worth International,Dallas/Fort Worth,TX,32.8972,-97.0378,30194,70341846,191
+ORD,Chicago O'Hare International,Chicago,IL,41.9769,-87.9081,30977,67230409,184
+LAX,Los Angeles International,Los Angeles,CA,33.9431,-118.4089,32575,49693008,95
+LAS,Harry Reid International,Las Vegas,NV,36.08,-115.1522,32211,49556875,135
+MCO,Orlando International,Orlando,FL,28.4292,-81.3067,31454,48070511,107
+PHX,Phoenix Sky Harbor International,Phoenix,AZ,33.4336,-112.0119,30466,47564272,122
+CLT,Charlotte Douglas International,Charlotte,NC,35.2131,-80.9511,31057,47260583,143
+SEA,Seattle/Tacoma International,Seattle,WA,47.45,-122.3117,30559,44082294,93
+SFO,San Francisco International,San Francisco,CA,37.6189,-122.3756,32457,37525106,80
+IAH,George Bush Intercontinental/Houston,Houston,TX,29.9856,-95.3411,31453,34476216,110
+BOS,Logan International,Boston,MA,42.3631,-71.0069,30721,33028159,83
+EWR,Newark Liberty International,Newark,NJ,40.6936,-74.1686,31703,31657082,86
+MSP,Minneapolis-St Paul International,Minneapolis,MN,44.8819,-93.2217,31650,31452674,122
+LGA,LaGuardia,New York,NY,40.7772,-73.8725,31703,31048551,78
+MIA,Miami International,Miami,FL,25.7961,-80.2897,32467,29475902,75
+DTW,Detroit Metro Wayne County,Detroit,MI,42.2125,-83.3533,31295,29120216,98
+JFK,John F. Kennedy International,New York,NY,40.64,-73.7786,31703,28122906,75
+PHL,Philadelphia International,Philadelphia,PA,39.8742,-75.2367,34100,25544408,91
+SLC,Salt Lake City International,Salt Lake City,UT,40.7883,-111.9778,34614,25435325,90
+FLL,Fort Lauderdale-Hollywood International,Fort Lauderdale,FL,26.0714,-80.1494,32467,25399443,90
+BNA,Nashville International,Nashville,TN,36.1239,-86.6778,30693,24571626,100
+SAN,San Diego International,San Diego,CA,32.7336,-117.1897,33570,24366952,66
+DCA,Ronald Reagan Washington National,Washington,DC,38.8514,-77.0378,30852,23562075,101
+BWI,Baltimore/Washington International Thurgood Marshall,Baltimore,MD,39.1758,-76.6689,30852,23492852,71
+TPA,Tampa International,Tampa,FL,27.9756,-82.5333,33195,22632444,78
+AUS,Austin - Bergstrom International,Austin,TX,30.1944,-97.67,30423,20400853,68
+MDW,Chicago Midway International,Chicago,IL,41.7858,-87.7525,30977,18166141,82
+IAD,Washington Dulles International,Washington,DC,38.9561,-77.4617,30852,17500703,90
+HNL,Daniel K Inouye International,Honolulu,HI,21.3178,-157.9203,32134,17439449,36
+PDX,Portland International,Portland,OR,45.5886,-122.5981,34057,17384354,65
+DAL,Dallas Love Field,Dallas,TX,32.8461,-96.8508,30194,16427382,68
+RDU,Raleigh-Durham International,Raleigh/Durham,NC,35.8758,-78.7856,34492,14664233,65
+STL,St Louis Lambert International,St. Louis,MO,38.7486,-90.37,31123,14588556,61
+SMF,Sacramento International,Sacramento,CA,38.6956,-121.5908,33192,13132034,44
+HOU,William P Hobby,Houston,TX,29.6461,-95.2772,31453,12758326,62
+MSY,Louis Armstrong New Orleans International,New Orleans,LA,29.9889,-90.25,33495,12214097,46
+SJU,Luis Munoz Marin International,San Juan,PR,18.4394,-66.0022,34819,11698548,37
+MCI,Kansas City International,Kansas City,MO,39.2972,-94.7133,33198,11169845,49
+SNA,John Wayne Airport-Orange County,Santa Ana,CA,33.6761,-117.8678,32575,10679159,35
+RSW,Southwest Florida International,Fort Myers,FL,26.5361,-81.7553,31714,10667913,57
+IND,Indianapolis International,Indianapolis,IN,39.7172,-86.2947,32337,10347905,43
+SJC,Norman Y. Mineta San Jose International,San Jose,CA,37.3631,-121.9286,32457,9990536,33
+SAT,San Antonio International,San Antonio,TX,29.5342,-98.4694,33214,9801705,36
+CLE,Cleveland-Hopkins International,Cleveland,OH,41.4103,-81.8533,30647,9474879,35
+PIT,Pittsburgh International,Pittsburgh,PA,40.4914,-80.2328,30198,9411214,55
+CMH,John Glenn Columbus International,Columbus,OH,39.9969,-82.8922,31066,8731456,42
+CVG,Cincinnati/Northern Kentucky International,Cincinnati,OH,39.0489,-84.6678,33105,8450630,48
+PBI,,,,,,34027,8406229,34
+OAK,Oakland International,Oakland,CA,37.7214,-122.2211,32457,8204757,30
+JAX,Jacksonville International,Jacksonville,FL,30.4947,-81.7044,31136,7427013,45
+OGG,Kahului Airport,Kahului,HI,20.9028,-156.4261,33830,6694095,25
+ONT,Ontario International,Ontario,CA,34.0561,-117.6011,32575,6455237,23
+BDL,Bradley International,Hartford,CT,41.9392,-72.6844,30529,6447542,40
+CHS,Charleston AFB/International,Charleston,SC,32.8986,-80.0406,30994,6320304,50
+BUR,Bob Hope,Burbank,CA,34.2006,-118.3586,32575,6222424,30
+MKE,General Mitchell International,Milwaukee,WI,42.9469,-87.8969,33342,5726394,30
+ABQ,Albuquerque International Sunport,Albuquerque,NM,35.0381,-106.61,30140,5187367,30
+ANC,Ted Stevens Anchorage International,Anchorage,AK,61.1742,-149.9981,30299,5186959,44
+BOI,Boise Air Terminal,Boise,ID,43.5644,-116.2228,30713,5162570,23
+OMA,Eppley Airfield,Omaha,NE,41.3031,-95.8939,33316,5159094,29
+BUF,Buffalo Niagara International,Buffalo,NY,42.9406,-78.7306,30792,5035934,27
+ORF,Norfolk International,Norfolk,VA,36.8947,-76.2011,33667,4991413,40
+RIC,Richmond International,Richmond,VA,37.5172,-77.3242,34524,4975605,34
+MEM,Memphis International,Memphis,TN,35.0428,-89.9767,33244,4754913,34
+RNO,Reno/Tahoe International,Reno,NV,39.4992,-119.7681,34570,4694721,21
+OKC,Okc Will Rogers International,Oklahoma City,OK,35.3925,-97.6022,33851,4563068,24
+SDF,Louisville Muhammad Ali International,Louisville,KY,38.1742,-85.7364,33044,4504435,35
+SRQ,Sarasota/Bradenton International,Sarasota/Bradenton,FL,27.3956,-82.5544,34986,4465429,58
+GRR,Gerald R. Ford International,Grand Rapids,MI,42.8819,-85.5239,31986,4255355,32
+PVD,Rhode Island Tf Green International,Providence,RI,41.7222,-71.4278,30721,4221884,35
+GEG,Spokane International,Spokane,WA,47.6192,-117.5353,31884,4212581,19
+SAV,Savannah/Hilton Head International,Savannah,GA,32.1286,-81.2,34685,4141383,31
+KOA,Ellison Onizuka Kona International at Keahole,Kona,HI,19.7333,-156.0461,32758,3988951,16
+TUS,Tucson International,Tucson,AZ,32.125,-110.9497,30436,3791908,19
+LGB,Long Beach Airport,Long Beach,CA,33.8181,-118.1519,32575,3775821,19
+ELP,El Paso International,El Paso,TX,31.8067,-106.3733,30615,3773891,17
+LIH,Lihue Airport,Lihue,HI,21.985,-159.3361,32982,3627788,14
+TYS,McGhee Tyson,Knoxville,TN,35.8111,-83.9942,35412,3559769,29
+MYR,Myrtle Beach International,Myrtle Beach,SC,33.6797,-78.9283,31135,3494020,40
+BHM,Birmingham-Shuttlesworth International,Birmingham,AL,33.5639,-86.7522,30599,3276578,22
+TUL,Tulsa International,Tulsa,OK,36.1983,-95.8894,34653,3255397,22
+DSM,Des Moines International,Des Moines,IA,41.5339,-93.6631,31423,3205912,29
+ALB,Albany International,Albany,NY,42.7492,-73.8047,30257,3164302,26
+SFB,Orlando Sanford International,Sanford,FL,28.7764,-81.2344,34761,3101140,58
+PNS,Pensacola International,Pensacola,FL,30.4728,-87.1881,33728,3060004,21
+GSP,Greenville-Spartanburg International,Greer,SC,34.8956,-82.2189,31871,3011124,28
+PSP,Palm Springs International,Palm Springs,CA,33.8297,-116.5067,34262,2962712,22
+SYR,Syracuse Hancock International,Syracuse,NY,43.1111,-76.1064,35096,2826474,27
+BZN,Bozeman Yellowstone International,Bozeman,MT,45.7772,-111.1503,30849,2807892,21
+ROC,Frederick Douglass Grtr Rochester International,Rochester,NY,43.1192,-77.6719,34576,2770815,24
+PIE,St Pete Clearwater International,St. Petersburg,FL,27.9086,-82.6864,33195,2761143,54
+PWM,Portland International Jetport,Portland,ME,43.6456,-70.3086,34321,2560842,25
+COS,City of Colorado Springs Municipal,Colorado Springs,CO,38.8058,-104.7008,30189,2518119,17
+XNA,Northwest Arkansas National,Fayetteville,AR,36.2817,-94.3078,31834,2460739,24
+VPS,Eglin AFB Destin Fort Walton Beach,Valparaiso,FL,30.4833,-86.5261,31504,2444265,29
+MSN,Dane County Regional-Truax Field,Madison,WI,43.14,-89.3375,33485,2428715,15
+FAT,Fresno Yosemite International,Fresno,CA,36.7767,-119.7189,31638,2329851,12
+HPN,Westchester County,White Plains,NY,41.0669,-73.7075,31703,2314392,24
+PGD,Punta Gorda Airport,Punta Gorda,FL,26.9186,-81.9908,34082,2282889,43
+LIT,Bill and Hillary Clinton Nat Adams Field,Little Rock,AR,34.7294,-92.2247,32600,2266580,14
+AVL,Asheville Regional,Asheville,NC,35.4361,-82.5419,30431,2221994,24
+GSO,Piedmont Triad International,Greensboro/High Point,NC,36.1014,-79.9411,31995,2034363,15
+AZA,Mesa Gateway,Phoenix,AZ,33.3078,-111.6553,30466,2032337,38
+ECP,Northwest Florida Beaches International,Panama City,FL,30.3583,-85.7956,31481,1904794,17
+ICT,Wichita Dwight D Eisenhower National,Wichita,KS,37.6503,-97.4322,30928,1855033,13
+ILM,Wilmington International,Wilmington,NC,34.2675,-77.9028,32323,1838971,23
+HSV,Huntsville International-Carl T Jones Field,Huntsville,AL,34.6372,-86.775,30255,1713238,13
+EUG,Mahlon Sweet Field,Eugene,OR,44.1247,-123.2108,31603,1664948,16
+MDT,Harrisburg International,Harrisburg,PA,40.1931,-76.7625,32070,1615476,17
+CID,The Eastern Iowa,Cedar Rapids/Iowa City,IA,41.8847,-91.7108,31003,1593778,14
+STT,Cyril E King,Charlotte Amalie,VI,18.3372,-64.9733,34945,1593727,17
+ISP,Long Island MacArthur,Islip,NY,40.7961,-73.1006,31703,1590655,17
+LEX,Blue Grass,Lexington,KY,38.0367,-84.6086,32945,1574282,15
+MAF,Midland International Air and Space Port,Midland/Odessa,TX,31.9425,-102.2019,33158,1523050,8
+SGF,Springfield-Branson National,Springfield,MO,37.2456,-93.3886,34783,1519186,13
+FSD,Joe Foss Field,Sioux Falls,SD,43.5808,-96.7417,31775,1481883,11
+SBA,Santa Barbara Municipal,Santa Barbara,CA,34.4258,-119.8411,34689,1481024,12
+EYW,Key West International,Key West,FL,24.5561,-81.76,31624,1469553,20
+HVN,Tweed New Haven,New Haven,CT,41.2636,-72.8878,32244,1468990,30
+BTV,Patrick Leahy Burlington International,Burlington,VT,44.4719,-73.1533,30785,1412732,17
+ITO,Hilo International,Hilo,HI,19.7214,-155.0544,32402,1409921,2
+MHT,Manchester Boston Regional,Manchester,NH,42.9328,-71.4358,30721,1368301,18
+CAE,Columbia Metropolitan,Columbia,SC,33.9389,-81.1194,30868,1348626,11
+RDM,Roberts Field,Bend/Redmond,OR,44.2542,-121.1506,34489,1288002,11
+CHA,Lovell Field,Chattanooga,TN,35.0378,-85.2019,30980,1271297,13
+DAY,James M Cox/Dayton International,Dayton,OH,39.9019,-84.2181,31267,1268420,12
+ATW,Appleton International,Appleton,WI,44.2581,-88.5192,30408,1250651,14
+JAN,Jackson Medgar Wiley Evers International,Jackson/Vicksburg,MS,32.3111,-90.0758,32448,1216043,8
+FAR,Hector International,Fargo,ND,46.9192,-96.8158,31637,1184313,10
+JAC,Jackson Hole,Jackson,WY,43.6072,-110.7378,32441,1141985,13
+LBB,Lubbock Preston Smith International,Lubbock,TX,33.6617,-101.8186,32896,1140593,8
+FAI,Fairbanks International,Fairbanks,AK,64.8153,-147.8536,31517,1116093,36
+FCA,Glacier Park International,Kalispell,MT,48.3139,-114.2522,31648,1114560,11
+SBN,South Bend International,South Bend,IN,41.7083,-86.3172,34696,1087107,14
+MFE,McAllen International,Mission/McAllen/Edinburg,TX,26.1758,-98.2386,33256,1075367,5
+MFR,Rogue Valley International - Medford,Medford,OR,42.375,-122.8733,33264,1070151,11
+PVU,Provo Municipal,Provo,UT,40.2189,-111.7225,34314,1048964,14
+PSC,Tri Cities,Pasco/Kennewick/Richland,WA,46.2647,-119.1189,34252,1048093,10
+MSO,Missoula Montana,Missoula,MT,46.9161,-114.0914,33486,1045314,11
+BIL,Billings Logan International,Billings,MT,45.8078,-108.5436,30620,1011281,15
+HRL,Valley International,Harlingen/San Benito,TX,26.2264,-97.6544,32206,969508,6
+FWA,Fort Wayne International,Fort Wayne,IN,40.9783,-85.1953,31823,963960,12
+ABE,Lehigh Valley International,Allentown/Bethlehem/Easton,PA,40.6517,-75.4428,30135,950832,12
+CAK,Akron-Canton Regional,Akron,OH,40.9167,-81.4408,30647,932575,19
+TVC,Cherry Capital,Traverse City,MI,44.7417,-85.5819,35380,922271,16
+RAP,Rapid City Regional,Rapid City,SD,44.0489,-103.0614,34457,901364,8
+JNU,Juneau International,Juneau,AK,58.3547,-134.5783,32523,888935,17
+TLH,Tallahassee International,Tallahassee,FL,30.3967,-84.3508,35249,877555,7
+BGR,Bangor International,Bangor,ME,44.8075,-68.8281,30581,862175,12
+ROA,Roanoke Blacksburg Regional,Roanoke,VA,37.3258,-79.9786,34574,826823,9
+BTR,Baton Rouge Metropolitan/Ryan Field,Baton Rouge,LA,30.5331,-91.15,30781,826092,5
+AMA,Rick Husband Amarillo International,Amarillo,TX,35.2317,-101.6992,30279,825744,6
+PIA,General Downing - Peoria International,Peoria,IL,40.6597,-89.6889,34108,801267,12
+SBP,San Luis Obispo County Regional,San Luis Obispo,CA,35.2369,-120.6403,34236,789980,9
+SHV,Shreveport Regional,Shreveport,LA,32.4469,-93.8286,30476,777261,6
+STS,Charles M. Schulz - Sonoma County,Santa Rosa,CA,38.5097,-122.8131,34433,772431,10
+CRP,Corpus Christi International,Corpus Christi,TX,27.7611,-97.4961,31140,747465,3
+DAB,Daytona Beach International,Daytona Beach,FL,29.18,-81.0581,31252,746250,8
+ASE,Aspen Pitkin County Sardy Field,Aspen,CO,39.2219,-106.8683,30372,711024,9
+CHO,Charlottesville Albemarle,Charlottesville,VA,38.1397,-78.4522,30990,701110,5
+GRB,Green Bay Austin Straubel International,Green Bay,WI,44.4847,-88.1297,31977,698341,4
+IDA,Idaho Falls Regional,Idaho Falls,ID,43.525,-112.0586,32280,697220,10
+ACY,Atlantic City International,Atlantic City,NJ,39.4592,-74.5786,30158,684964,6
+FNT,Bishop International,Flint,MI,42.9656,-83.7447,31721,683946,10
+MLI,Quad Cities International,Moline,IL,41.4475,-90.5081,33367,678776,10
+BQN,Rafael Hernandez,Aguadilla,PR,18.4947,-67.1294,30732,672445,4
+MOB,Mobile Regional,Mobile,AL,30.6914,-88.2428,30562,671108,5
+GJT,Grand Junction Regional,Grand Junction,CO,39.1186,-108.5144,31921,662043,6
+GPT,Gulfport-Biloxi International,Gulfport/Biloxi,MS,30.4011,-89.0661,31973,660034,7
+EGE,Eagle County Regional,Eagle,CO,39.6428,-106.9158,31503,644632,11
+MRY,Monterey Regional,Monterey,CA,36.5869,-121.8419,34922,640650,8
+AGS,Augusta Regional at Bush Field,Augusta,GA,33.37,-81.9644,30208,638363,4
+BIS,Bismarck Municipal,Bismarck/Mandan,ND,46.7686,-100.7414,30627,616669,6
+PAE,Seattle Paine Field International,Everett,WA,47.9072,-122.2822,34004,605242,9
+LFT,Lafayette Regional Paul Fournet Field,Lafayette,LA,30.2039,-91.9864,32951,581579,4
+DRO,Durango La Plata County,Durango,CO,37.1517,-107.7539,30285,563316,4
+GNV,Gainesville Regional,Gainesville,FL,29.6908,-82.2728,31953,558207,4
+STX,Henry E. Rohlsen,Christiansted,VI,17.7017,-64.8019,34992,532646,8
+MLB,Melbourne Orlando International,Melbourne,FL,28.1022,-80.6433,33360,516649,5
+MTJ,Montrose Regional,Montrose/Delta,CO,38.5089,-107.8944,33502,514648,8
+TRI,Tri Cities,Bristol/Johnson City/Kingsport,TN,36.4753,-82.4075,35323,499608,5
+KTN,Ketchikan International,Ketchikan,AK,55.3542,-131.7111,31401,459493,5
+HDN,Yampa Valley,Hayden,CO,40.4811,-107.2178,34699,459157,8
+EVV,Evansville Regional,Evansville,IN,38.04,-87.5297,31612,455202,7
+BLI,Bellingham International,Bellingham,WA,48.7928,-122.5375,30666,442491,6
+AVP,Wilkes Barre Scranton International,Scranton/Wilkes-Barre,PA,41.3403,-75.7217,30434,442326,7
+CRW,West Virginia International Yeager,Charleston/Dunbar,WV,38.3761,-81.5928,31146,438989,6
+BFL,Meadows Field,Bakersfield,CA,35.4336,-119.0575,30561,435386,4
+SGU,St George Regional,St. George,UT,37.0364,-113.5103,34794,432960,5
+SAF,Santa Fe Regional,Santa Fe,NM,35.6167,-106.0892,34674,402228,4
+MGM,Montgomery Regional,Montgomery,AL,32.3006,-86.39,33277,398058,4
+BLV,Scott AFB MidAmerica St Louis,Belleville,IL,38.5453,-89.8353,30676,383883,8
+USA,Concord Padgett Regional,Concord,NC,35.3878,-80.7092,32544,382364,10
+GTF,Great Falls International,Great Falls,MT,47.4767,-111.3731,31895,372147,6
+MOT,Minot International,Minot,ND,48.2578,-101.2781,33304,357343,5
+LCK,Rickenbacker International,Columbus,OH,39.8139,-82.9278,31066,338878,8
+FAY,Fayetteville Regional/Grannis Field,Fayetteville,NC,34.9878,-78.8844,31641,331903,2
+ILG,New Castle,Wilmington,DE,39.6783,-75.6069,32320,330533,10
+BET,Bethel Airport,Bethel,AK,60.7786,-161.8372,30113,326784,38
+BMI,Central Il Regional Airport at Bloomington,Bloomington/Normal,IL,40.4778,-88.9103,30685,312231,5
+OAJ,Albert J Ellis,Jacksonville/Camp Lejeune,NC,34.8292,-77.6122,33795,311819,2
+TTN,Trenton Mercer,Trenton,NJ,40.2767,-74.8133,35356,308844,5
+RFD,Chicago/Rockford International,Rockford,IL,42.1953,-89.0972,34512,294810,6
+ACK,Nantucket Memorial,Nantucket,MA,41.2533,-70.0606,30154,293147,11
+SCE,State College Regional,State College,PA,40.85,-77.8475,34711,291561,3
+SUN,Friedman Memorial,Sun Valley/Hailey/Ketchum,ID,43.5039,-114.2956,35041,282761,6
+DLH,Duluth International,Duluth,MN,46.8414,-92.1831,31337,280438,2
+BRO,Brownsville South Padre Island International,Brownsville,TX,25.9108,-97.4292,30747,277054,2
+LRD,Laredo International,Laredo,TX,27.5442,-99.4617,33038,276327,3
+GUM,Guam International,Guam,TT,13.4839,144.7972,32016,269696,3
+ACV,California Redwood Coast Humboldt County,Arcata/Eureka,CA,40.9778,-124.1083,30157,268096,4
+LNK,Lincoln Airport,Lincoln,NE,40.8519,-96.7558,33029,264804,2
+VRB,Vero Beach Regional,Vero Beach,FL,27.6556,-80.4181,35628,256586,6
+SIT,Sitka Rocky Gutierrez,Sitka,AK,57.0469,-135.3611,34828,245793,6
+SWF,New York Stewart International,Newburgh/Poughkeepsie,NY,41.5042,-74.1047,31703,242929,7
+HHH,Hilton Head Airport,Hilton Head,SC,32.2244,-80.6975,32124,240456,6
+COU,Columbia Regional,Columbia,MO,38.8214,-92.2156,32474,236174,3
+MBS,MBS International,Saginaw/Bay City/Midland,MI,43.5331,-84.0797,33184,226695,2
+MLU,Monroe Regional,Monroe,LA,32.5114,-92.0367,33377,225898,2
+LAN,Capital Region International,Lansing,MI,42.7786,-84.5861,32884,221401,5
+HTS,Tri-State/Milton J. Ferguson Field,Ashland,WV,38.3686,-82.5603,32223,216152,5
+ORH,Worcester Regional,Worcester,MA,42.2672,-71.8756,33933,213723,6
+ELM,Elmira/Corning Regional,Elmira/Corning,NY,42.1578,-76.8964,31537,212586,4
+RST,Rochester International,Rochester,MN,43.91,-92.4967,32547,211835,2
+XWA,Williston Basin International,Williston,ND,48.2597,-103.7506,32389,209036,2
+ABI,Abilene Regional,Abilene,TX,32.4083,-99.6825,30136,206064,1
+HLN,Helena Regional,Helena,MT,46.6067,-111.9833,32156,204158,3
+CPR,Casper/Natrona County International,Casper,WY,42.9058,-106.4636,31122,203939,1
+AEX,Alexandria International,Alexandria,LA,31.3233,-92.5469,30185,192294,2
+PSE,Mercedita,Ponce,PR,18.0089,-66.5644,34254,190162,2
+EWN,Coastal Carolina Regional,New Bern/Morehead/Beaufort,NC,35.0736,-77.0425,31617,189296,3
+GFK,Grand Forks International,Grand Forks,ND,47.9464,-97.1731,31898,182849,3
+LCH,Lake Charles Regional,Lake Charles,LA,30.1261,-93.2233,31205,182584,2
+LAL,Lakeland Linder International,Lakeland,FL,27.9878,-82.0189,33195,181136,6
+GRK,Robert Gray AAF,Killeen,TX,31.0672,-97.8289,31982,176913,1
+RDD,Redding Regional,Redding,CA,40.5097,-122.295,33792,173434,4
+PBG,Plattsburgh International,Plattsburgh,NY,44.6508,-73.4681,34025,172272,5
+MVY,Martha's Vineyard Airport,Martha's Vineyard,MA,41.3931,-70.6122,33541,171742,9
+AZO,Kalamazoo/Battle Creek International,Kalamazoo,MI,42.2358,-85.5539,30469,171423,2
+CWA,Central Wisconsin,Mosinee,WI,44.78,-89.6753,30424,169741,2
+CMI,University of Illinois/Willard,Champaign/Urbana,IL,40.0383,-88.2767,31067,167218,2
+MHK,Manhattan Regional,Manhattan/Ft. Riley,KS,39.1422,-96.6689,33290,167112,2
+ADQ,Kodiak Airport,Kodiak,AK,57.7497,-152.4939,30070,165561,7
+PSM,Portsmouth International at Pease,Portsmouth,NH,43.0781,-70.8233,34259,164211,3
+YUM,Yuma MCAS/Yuma International,Yuma,AZ,32.6567,-114.6061,33785,161431,2
+FLG,Flagstaff Pulliam,Flagstaff,AZ,35.1403,-111.6692,31695,160423,2
+MKK,Molokai,Hoolehua,HI,21.1528,-157.0964,33347,150721,3
+GRI,Central Nebraska Regional,Grand Island,NE,40.9806,-98.3147,31980,148452,3
+SPN,Francisco C. Ada Saipan International,Saipan,TT,15.1203,145.73,34955,143401,3
+PUW,Pullman Moscow Regional,Pullman,WA,46.7417,-117.1117,34303,141513,2
+LYH,Lynchburg Regional/Preston Glenn Field,Lynchburg,VA,37.3253,-79.2011,33139,140518,1
+ITH,Ithaca Tompkins International,Ithaca/Cortland,NY,42.4914,-76.4586,32397,135750,3
+IAG,Niagara Falls International,Niagara Falls,NY,43.1094,-78.9331,32265,134613,3
+GUC,Gunnison-Crested Butte Regional,Gunnison,CO,38.5361,-106.9294,32012,134196,3
+SCK,Stockton Metro,Stockton,CA,37.8947,-121.24,34716,133260,2
+OME,Nome Airport,Nome,AK,64.5106,-165.4447,33873,132434,17
+SBY,Salisbury-Ocean City/Wicomico Regional,Salisbury,MD,38.3419,-75.5094,34704,131789,2
+ERI,Erie International/Tom Ridge Field,Erie,PA,42.0792,-80.18,31577,129246,3
+CLL,Easterwood Field,College Station/Bryan,TX,30.5881,-96.3608,31049,127025,1
+ENA,Kenai Municipal,Kenai,AK,60.5722,-151.2472,31555,125613,1
+TOL,Eugene F Kranz Toledo Express,Toledo,OH,41.5908,-83.8008,35165,121875,3
+FSM,Fort Smith Regional,Fort Smith,AR,35.3353,-94.3678,31778,119841,1
+LBE,Arnold Palmer Regional,Latrobe,PA,40.2731,-79.4103,32898,119221,2
+PHF,Newport News/Williamsburg International,Newport News/Williamsburg,VA,37.1264,-76.4989,33667,118538,1
+GTR,Golden Triangle Regional,Columbus,MS,33.4483,-88.5914,30894,112511,2
+MQT,Marquette Sawyer Regional,Marquette,MI,46.3492,-87.3964,33459,112075,3
+OTZ,Ralph Wien Memorial,Kotzebue,AK,66.8892,-162.6067,33970,111957,13
+VLD,Valdosta Regional,Valdosta,GA,30.79,-83.275,35550,110269,1
+BQK,Brunswick Golden Isles,Brunswick,GA,31.2592,-81.4664,30731,108580,1
+PSG,Petersburg James A Johnson,Petersburg,AK,56.8014,-132.9461,34256,104861,2
+WRG,Wrangell Airport,Wrangell,AK,56.4844,-132.3697,35841,104555,2
+SCC,Deadhorse Airport,Deadhorse,AK,70.1947,-148.4653,30073,103799,4
+DHN,Dothan Regional,Dothan,AL,31.3211,-85.4494,31308,102967,1
+ACT,Waco Regional,Waco,TX,31.6042,-97.2297,30155,102698,1
+TYR,Tyler Pounds Regional,Tyler,TX,32.3539,-95.4028,35411,100439,1
+SJT,San Angelo Regional/Mathis Field,San Angelo,TX,31.3578,-100.4964,34842,98768,1
+LNY,Lanai Airport,Lanai,HI,20.7856,-156.9514,33034,94953,2
+SPI,Abraham Lincoln Capital,Springfield,IL,39.8442,-89.6783,34952,94445,3
+ROW,Roswell Air Center,Roswell,NM,33.3,-104.5294,34588,90708,1
+HGR,Hagerstown Regional-Richard A. Henson Field,Hagerstown,MD,39.7086,-77.7264,32119,90592,3
+YKM,Yakima Air Terminal/McAllister Field,Yakima,WA,46.5681,-120.5442,36101,89335,1
+BRW,Wiley Post/Will Rogers Memorial,Barrow,AK,71.2847,-156.7686,30107,84986,5
+LSE,La Crosse Regional,La Crosse,WI,43.8789,-91.2561,33076,84677,1
+EAT,Pangborn Memorial,Wenatchee,WA,47.3989,-120.2069,31470,84262,1
+LAW,Lawton-Fort Sill Regional,Lawton/Fort Sill,OK,34.5667,-98.4164,32891,81938,1
+CLD,McClellan-Palomar,Carlsbad,CA,33.1283,-117.28,31041,80971,2
+CKB,North Central West Virginia,Clarksburg/Fairmont,WV,39.2978,-80.2275,31027,77904,3
+LWS,Lewiston Nez Perce County,Lewiston,ID,46.3717,-117.0069,33127,77867,2
+ALW,Walla Walla Regional,Walla Walla,WA,46.0925,-118.2842,30275,76556,1
+GUF,Gulf Shores International Jack Edwards Field,Gulf Shores,AL,30.2903,-87.6769,36422,76484,3
+PGV,Pitt Greenville,Greenville,NC,35.6356,-77.3842,34092,75890,1
+ABY,Southwest Georgia Regional,Albany,GA,31.5356,-84.1944,30146,74518,1
+VQS,Antonio Rivera Rodriguez,Vieques,PR,18.1347,-65.4936,35626,73334,6
+COD,Yellowstone Regional,Cody,WY,44.5203,-109.0239,31097,71551,1
+GCK,Garden City Regional,Garden City,KS,37.9225,-100.7231,31867,69982,1
+TWF,Joslin Field - Magic Valley Regional,Twin Falls,ID,42.4808,-114.4856,35389,69195,1
+AKN,King Salmon Airport,King Salmon,AK,58.6781,-156.6519,30245,68836,12
+TXK,Texarkana Regional-Webb Field,Texarkana,AR,33.4564,-93.9892,35401,68197,1
+HYA,Cape Cod Gateway,Hyannis,MA,41.6694,-70.2803,32250,67323,7
+CSG,Columbus Airport,Columbus,GA,32.5139,-84.9411,31150,66558,1
+DLG,Dillingham Airport,Dillingham,AK,59.0447,-158.5056,31336,65086,10
+BPT,Jack Brooks Regional,Beaumont/Port Arthur,TX,29.9533,-94.0242,30728,64359,1
+CDV,Merle K Mudhole Smith,Cordova,AK,60.4917,-145.4775,30913,64197,2
+GGG,East Texas Regional,Longview,TX,32.3897,-94.7167,31905,63387,1
+PLN,Pellston Regional Emmet County,Pellston,MI,45.5708,-84.7967,34150,61842,2
+SBD,San Bernardino International,San Bernardino,CA,34.0953,-117.235,34691,61298,2
+RHI,Rhinelander/Oneida County,Rhinelander,WI,45.6308,-89.4667,34520,60803,2
+CIU,Chippewa County International,Sault Ste. Marie,MI,46.255,-84.4769,31013,60675,3
+SPS,Sheppard AFB/Wichita Falls Municipal,Wichita Falls,TX,33.9889,-98.4919,34960,60601,1
+SLN,Salina Regional,Salina,KS,38.7897,-97.6544,34877,60591,3
+CYS,Cheyenne Regional/Jerry Olson Field,Cheyenne,WY,41.1567,-104.8203,31233,60249,1
+SWO,Stillwater Regional,Stillwater,OK,36.1586,-97.0867,35074,60247,1
+GCC,Northeast Wyoming Regional,Gillette,WY,44.3472,-105.5414,31865,60176,1
+SHR,Sheridan County,Sheridan,WY,44.7717,-106.9844,34812,59910,1
+CMX,Houghton County Memorial,Hancock/Houghton,MI,47.1683,-88.4892,31076,59826,1
+PPG,Pago Pago International,Pago Pago,TT,-14.3317,-170.7114,34222,59758,1
+SUX,Sioux Gateway Brig Gen Bud Day Field,Sioux City,IA,42.4014,-96.3844,35048,55985,2
+HOB,Lea County Regional,Hobbs,NM,32.6878,-103.2178,32177,55045,2
+STC,St. Cloud Regional,St. Cloud,MN,45.5461,-94.0586,32556,54054,1
+BJI,Bemidji Regional,Bemidji,MN,47.5108,-94.9347,30631,53631,1
+PRC,Prescott Regional Ernest A Love Field,Prescott,AZ,34.6547,-112.4192,34237,53521,2
+OTH,Southwest Oregon Regional,North Bend/Coos Bay,OR,43.4169,-124.2469,33964,52416,2
+RKS,Southwest Wyoming Regional,Rock Springs,WY,41.5942,-109.0653,34543,52131,1
+ABR,Aberdeen Regional,Aberdeen,SD,45.4467,-98.4231,30141,51568,1
+RIW,Central Wyoming Regional,Riverton/Lander,WY,43.0656,-108.4606,34534,51066,1
+ART,Watertown International,Watertown,NY,43.9919,-76.0194,30361,50802,1
+DIK,Dickinson - Theodore Roosevelt Regional,Dickinson,ND,46.8006,-102.8044,31315,49966,1
+FLO,Florence Regional,Florence,SC,34.1861,-79.7244,31699,49559,1
+EAU,Chippewa Valley Regional,Eau Claire,WI,44.8658,-91.4842,31471,48918,1
+EAR,Kearney Regional,Kearney,NE,40.7317,-99.0081,31468,48427,1
+TIQ,Francisco Manglona Borja Tinian International,Tinian,TT,14.9992,145.6194,35215,47782,1
+YAK,Yakutat Airport,Yakutat,AK,59.5089,-139.6597,35991,47404,2
+BTM,Bert Mooney,Butte,MT,45.9511,-112.4956,30779,46516,2
+JLN,Joplin Regional,Joplin,MO,37.1497,-94.4981,32511,46275,2
+JRV,Jose Aponte de la Torre,Ceiba,PR,18.245,-65.6433,33743,43256,4
+PQI,Presque Isle International,Presque Isle/Houlton,ME,46.685,-68.0469,34231,42283,1
+BFF,Scottsbluff W Neb Regional Wm B Heilig Field,Scottsbluff,NE,41.8742,-103.5956,30558,41543,1
+CPX,Benjamin Rivera Noriega,Culebra,PR,18.3131,-65.3039,31126,40648,4
+IMT,Ford,Iron Mountain/Kingsfd,MI,45.8183,-88.1144,32335,40402,2
+MEI,Key Field,Meridian,MS,32.33,-88.7542,33241,40105,1
+WST,Westerly State,Westerly,RI,41.3497,-71.8033,35855,39502,1
+BID,Block Island State,Block Island,RI,41.1681,-71.5778,30613,39476,1
+JST,John Murtha Johnstown-Cambria County,Johnstown,PA,40.3153,-78.8342,32559,38191,2
+PIH,Pocatello Regional,Pocatello,ID,42.8986,-112.605,34113,37603,1
+ALO,Waterloo Regional,Waterloo,IA,42.5606,-92.4025,30268,36969,1
+DUT,Unalaska Airport,Unalaska,AK,53.8989,-166.545,31445,36789,5
+HOM,Homer Airport,Homer,AK,59.6456,-151.4767,30009,36571,4
+LNS,Lancaster Airport,Lancaster,PA,40.1222,-76.2944,33032,36401,3
+LAR,Laramie Regional,Laramie,WY,41.3133,-105.6728,32888,35307,1
+SIG,Isla Grande,San Juan,PR,18.4589,-66.1028,34819,34728,4
+HYS,Hays Regional,Hays,KS,38.8422,-99.2731,32255,34487,1
+SMX,Santa Maria Public/Capt. G. Allan Hancock Field,Santa Maria,CA,34.9036,-120.4589,34905,32737,2
+ESC,Delta County,Escanaba,MI,45.7228,-87.0936,31587,32620,2
+JMS,Jamestown Regional,Jamestown,ND,46.9297,-98.6781,32519,32119,2
+KLW,Klawock Airport,Klawock,AK,55.5792,-133.0761,30007,32087,3
+OGS,Ogdensburg International,Ogdensburg,NY,44.6822,-75.4633,33832,32071,2
+PIB,Hattiesburg-Laurel Regional,Hattiesburg/Laurel,MS,31.4672,-89.3369,34109,32049,1
+PIR,Pierre Regional,Pierre,SD,44.3864,-100.2958,34120,31953,1
+EKO,Elko Regional,Elko,NV,40.825,-115.7914,31525,31765,1
+BFI,Boeing Field/King County International,Seattle,WA,47.53,-122.3019,30559,31691,3
+BRD,Brainerd Lakes Regional,Brainerd,MN,46.4042,-94.1336,30739,30668,1
+BKW,Raleigh County Memorial,Beckley,WV,37.7872,-81.1242,30654,30325,2
+LKE,Lake Union Terminal,Seattle,WA,47.6289,-122.3386,30559,30090,7
+LBF,North Platte Regional Airport Lee Bird Field,North Platte,NE,41.1261,-100.6836,32899,30024,1
+BGM,Greater Binghamton/Edwin A. Link Field,Binghamton,NY,42.2083,-75.9797,30577,29577,1
+TUP,Tupelo Regional,Tupelo,MS,34.2689,-88.77,35374,29500,2
+MGW,Morgantown Municipal Walter L Bill Hart Field,Morgantown,WV,39.6436,-79.9175,33282,29306,2
+INL,Falls International Einarson Field,International Falls,MN,48.5656,-93.4022,32343,28787,1
+VCT,Victoria Regional,Victoria,TX,28.8542,-96.9186,35569,27421,1
+ATY,Watertown Regional,Watertown,SD,44.9139,-97.1547,30409,27044,3
+BIH,Bishop Airport,Bishop,CA,37.3731,-118.3636,30617,26620,2
+APN,Alpena County Regional,Alpena,MI,45.0781,-83.5603,30333,25097,1
+VEL,Vernal Regional,Vernal,UT,40.4361,-109.5114,35582,24683,2
+OGD,Ogden-Hinckley,Ogden,UT,41.1947,-112.0128,32131,24531,1
+GAL,Edward G. Pitka Sr.,Galena,AK,64.7361,-156.9344,31844,24490,7
+PAH,Barkley Regional,Paducah,KY,37.0611,-88.7725,34006,24421,1
+WYS,Yellowstone,West Yellowstone,MT,44.6883,-111.1178,35897,24397,2
+DVL,Devils Lake Regional,Devils Lake,ND,48.1167,-98.91,31447,24156,2
+MCN,Middle Georgia Regional,Macon,GA,32.6928,-83.6492,33155,24122,2
+MWA,Veterans Airport of Southern Illinois,Marion/Herrin,IL,37.755,-89.0111,33543,24018,1
+CNY,Canyonlands Regional,Moab,UT,38.7639,-109.7456,31092,23962,2
+ALS,San Luis Valley Regional/Bergman Field,Alamosa,CO,37.435,-105.8678,30272,23429,1
+CDC,Cedar City Regional,Cedar City,UT,37.7019,-113.0981,30918,23400,1
+CVN,Clovis Regional,Clovis,NM,34.4267,-103.0786,31197,22875,2
+HIB,Range Regional,Hibbing,MN,47.3867,-92.8389,32129,22442,1
+SLE,McNary Field,Salem,OR,44.9119,-123.0033,34871,22069,1
+TBN,Waynesville-St. Robert Regional Forney Field,Fort Leonard Wood,MO,37.7417,-92.1408,35138,22025,2
+FRD,Friday Harbor Airport,Friday Harbor,WA,48.5219,-123.0244,31646,21855,3
+DEC,Decatur Airport,Decatur,IL,39.8344,-88.8656,31288,21373,1
+AOO,Altoona-Blair County,Altoona,PA,40.2964,-78.32,30322,21141,1
+PGA,Page Municipal,Page,AZ,36.9261,-111.4483,34081,20842,1
+TEX,Telluride Regional,Telluride,CO,37.9539,-107.9089,35177,20577,2
+MKL,Jackson Regional,Jackson,TN,35.6,-88.9156,33348,20359,2
+SOW,Show Low Regional,Show Low,AZ,34.2683,-109.9972,34943,20165,1
+CGI,Cape Girardeau Regional,Cape Girardeau,MO,37.225,-89.5708,30967,19932,1
+GST,Gustavus Airport,Gustavus,AK,58.4253,-135.7075,31997,19418,1
+LBL,Liberal Mid-America Regional,Liberal,KS,37.0506,-100.9564,32902,18654,1
+BHB,Hancock County-Bar Harbor,Bar Harbor,ME,44.4522,-68.3619,30589,18315,1
+EMK,Emmonak Airport,Emmonak,AK,62.7861,-164.4908,31550,18260,4
+DDC,Dodge City Regional,Dodge City,KS,37.7631,-99.9656,31283,17935,1
+LEB,Lebanon Municipal,Lebanon-Hanover,NH,43.6261,-72.3042,32932,17635,2
+MCW,Mason City Municipal,Mason City,IA,43.1578,-93.3311,33211,17474,1
+OWB,Owensboro Daviess County Regional,Owensboro,KY,37.7397,-87.1672,33983,17413,1
+FOD,Fort Dodge Regional,Fort Dodge,IA,42.5525,-94.1914,31725,17339,1
+MSL,Northwest Alabama Regional,Muscle Shoals,AL,34.7453,-87.6103,33484,17179,1
+LAF,Purdue University,Lafayette,IN,40.4122,-86.9369,32878,17026,1
+MAZ,Eugenio Maria de Hostos,Mayaguez,PR,18.2556,-67.1483,33176,16687,1
+ESD,Orcas Island,Eastsound,WA,48.7083,-122.9106,31588,16640,2
+LWB,Greenbrier Valley,Lewisburg,WV,37.8583,-80.3994,33121,16386,2
+TVF,Thief River Falls Regional,Thief River Falls,MN,48.0656,-96.185,35381,16381,1
+HNS,Haines Airport,Haines,AK,59.2439,-135.5236,31402,15973,2
+MBL,Manistee County-Blacker,Manistee/Ludington,MI,44.2725,-86.2469,33182,15961,1
+ROP,Benjamin Taisacan Manglona International,Rota,TT,14.1744,145.2411,34582,15158,2
+IWD,Gogebic-Iron County,Ironwood,MI,46.5275,-90.1314,32412,15156,2
+CEC,Jack McNamara Field,Crescent City,CA,41.7803,-124.2367,30930,15145,2
+FMN,Four Corners Regional,Farmington,NM,36.7414,-108.2311,31711,14953,1
+SHD,Shenandoah Valley Regional,Staunton,VA,38.2639,-78.8964,34802,14769,1
+CEZ,Cortez Municipal,Cortez,CO,37.3031,-108.6281,30950,14179,2
+GLH,Greenville Mid Delta,Greenville,MS,33.4853,-90.9847,31931,14119,2
+DBQ,Dubuque Regional,Dubuque,IA,42.4019,-90.7094,31274,14053,1
+MKG,Muskegon County,Muskegon,MI,43.1678,-86.2356,33344,13873,1
+SDY,Sidney Richland Regional,Sidney,MT,47.7114,-104.1919,34745,13677,1
+VAK,Chevak Airport,Chevak,AK,61.5408,-165.6008,35554,13637,3
+PDT,Eastern Oregon Regional at Pendleton,Pendleton,OR,45.695,-118.8433,34054,13439,1
+SVC,Grant County,Silver City/Hurley,NM,32.6367,-108.1564,35051,12672,2
+HPB,Hooper Bay Airport,Hooper Bay,AK,61.5239,-166.1467,32195,12468,3
+RKD,Knox County Regional,Rockland,ME,44.0603,-69.0997,34539,12457,1
+KEH,Kenmore Air Harbor,Kenmore,WA,47.7547,-122.2592,30559,12210,6
+FYU,Fort Yukon Airport,Fort Yukon,AK,66.5725,-145.2464,31833,11959,3
+PKB,Mid-Ohio Valley Regional,Parkersburg,WV,39.345,-81.4392,34131,11745,1
+RBH,Brooks Lodge Airport,Brooks Lodge,AK,58.55,-155.8,34468,11742,2
+HHR,Jack Northrop Field/Hawthorne Municipal,Hawthorne,CA,33.9228,-118.335,32575,11672,3
+KWN,Quinhagak Airport,Quinhagak,AK,59.755,-161.8453,32853,11305,3
+UNK,Unalakleet Airport,Unalakleet,AK,63.8833,-160.7967,35478,11192,5
+ANI,Aniak Airport,Aniak,AK,61.5814,-159.5453,30304,11112,10
+SGY,Skagway Airport,Skagway,AK,59.4603,-135.3169,34797,11056,2
+HNH,Hoonah Airport,Hoonah,AK,58.0961,-135.4089,32171,10925,1
+MSS,Massena International-Richards Field,Massena,NY,44.9361,-74.845,33490,10731,1
+IRK,Kirksville Regional,Kirksville,MO,40.095,-92.5458,32375,10654,1
+KPN,Kipnuk Airport,Kipnuk,AK,59.9317,-164.0281,32779,10395,2
+KSM,St. Mary's Airport,St. Mary's,AK,62.0608,-163.3019,32807,10331,4
+PVC,Provincetown Municipal,Provincetown,MA,42.0722,-70.2208,34306,10216,2
+FBS,Friday Harbor Seaplane Base,Friday Harbor,WA,48.5375,-123.0083,31646,9884,7
+KOT,Kotlik Airport,Kotlik,AK,63.0306,-163.5328,32769,9717,3
+RUT,Rutland - Southern Vermont Regional,Rutland,VT,43.5297,-72.9497,34648,9705,1
+MOU,Mountain Village Airport,Mountain Village,AK,62.0947,-163.6828,33434,9699,3
+PQS,Pilot Station Airport,Pilot Station,AK,61.9614,-162.9422,34234,9648,4
+MCE,Merced Yosemite Regional,Merced,CA,37.2847,-120.5139,33194,9638,2
+AUK,Alakanuk Airport,Alakanuk,AK,62.6831,-164.7222,30416,9491,4
+KUK,Kasigluk Airport,Kasigluk,AK,60.8733,-162.5244,32831,9384,3
+EEK,Eek Airport,Eek,AK,60.2136,-162.0439,31492,8937,3
+CYF,Chefornak Airport,Chefornak,AK,60.1369,-164.2792,31227,8933,2
+BRL,Southeast Iowa Regional,Burlington,IA,40.7831,-91.1256,30744,8798,2
+SCM,Scammon Bay Airport,Scammon Bay,AK,61.8444,-165.5736,34718,8758,3
+RCE,Roche Harbor Airport,Roche Harbor,WA,48.6122,-123.1386,34477,8739,7
+AUG,Augusta State,Augusta/Waterville,ME,44.3178,-69.7967,30414,8566,1
+SLK,Adirondack Regional,Saranac Lake/Lake Placid,NY,44.3806,-74.2128,34875,8565,2
+CNM,Cavern City Air Terminal,Carlsbad,NM,32.3375,-104.2633,31085,8407,2
+SVA,Savoonga Airport,Savoonga,AK,63.6864,-170.4931,35049,8336,2
+OOK,Toksook Bay,Toksook,AK,60.5414,-165.0872,33894,8332,3
+MUE,Waimea-Kohala,Kamuela,HI,20.0014,-155.6681,33520,8306,2
+LUP,Kalaupapa Airport,Kalaupapa,HI,21.2111,-156.9736,33109,8216,2
+DUJ,DuBois Regional,DuBois,PA,41.1783,-78.8986,31441,8206,2
+GAM,Gambell Airport,Gambell,AK,63.7667,-171.7328,31845,8119,2
+WTL,Tuntutuliak Airport,Tuntutuliak,AK,60.3511,-162.6547,35862,8074,4
+MLL,Marshall Don Hunter Sr.,Marshall,AK,61.8642,-162.0261,33369,8072,4
+AIN,Wainwright Airport,Wainwright,AK,70.6381,-159.9947,30225,8044,2
+PHO,Point Hope Airport,Point Hope,AK,68.3481,-166.7992,34102,7908,2
+ORV,Robert/Bob/Curtis Memorial,Noorvik,AK,66.8175,-161.0222,33942,7779,2
+WFB,Ketchikan Waterfront Seaplane Base,Ketchikan,AK,55.3581,-131.6683,31401,7708,5
+AIA,Alliance Municipal,Alliance,NE,42.0536,-102.8033,30221,7610,1
+NUP,Nunapitchuk Airport,Nunapitchuk,AK,60.9061,-162.4406,33770,7532,3
+KKH,Kongiganak Airport,Kongiganak,AK,59.9617,-162.8806,32708,7506,3
+ATT,Atmautluak Airport,Atmautluak,AK,60.8678,-162.2742,30405,7434,3
+GUP,Gallup Municipal,Gallup,NM,35.5111,-108.7894,32018,7424,2
+ELI,Elim Airport,Elim,AK,64.615,-162.2706,31535,7371,3
+SMK,St. Michael Airport,St. Michael,AK,63.49,-162.1103,34895,7269,3
+HRO,Boone County,Harrison,AR,36.2614,-93.1547,32207,7253,2
+HSL,Huslia Airport,Huslia,AK,65.6978,-156.3514,32214,7202,3
+UIN,Quincy Regional-Baldwin Field,Quincy,IL,39.9431,-91.1944,35454,7168,2
+NUI,Nuiqsut Airport,Nuiqsut,AK,70.2097,-151.0064,33767,7034,2
+WMO,White Mountain Airport,White Mountain,AK,64.6892,-163.4128,35794,6872,2
+ABL,Ambler River,Ambler,AK,67.0875,-157.8458,30139,6837,3
+AKP,Anaktuvuk Pass Airport,Anaktuvuk Pass,AK,68.1336,-151.7433,30247,6774,3
+RBY,Ruby Airport,Ruby,AK,64.7272,-155.47,34474,6738,3
+BKC,Buckland Airport,Buckland,AK,65.9817,-161.1492,30640,6682,2
+MCG,McGrath Airport,McGrath,AK,62.9511,-155.605,33196,6663,4
+WBB,Stebbins Airport,Stebbins,AK,63.5158,-162.2781,35721,6638,3
+ATK,Atqasuk Edward Burnell Sr. Memorial,Atqasuk,AK,70.4672,-157.4356,30396,6632,2
+NUL,Nulato Airport,Nulato,AK,64.7294,-158.0742,33768,6594,4
+WLK,Selawik Airport,Selawik,AK,66.6003,-159.9858,30020,6575,1
+IPL,Imperial County,El Centro,CA,32.8342,-115.5789,32363,6538,2
+KKA,Koyuk Alfred Adams,Koyuk,AK,64.9394,-161.1542,32704,6494,4
+MRI,Merrill Field,Anchorage,AK,61.2136,-149.8447,30299,6489,4
+KKI,Akiachak Airport,Akiachak,AK,60.9139,-161.4933,32709,6475,3
+GLV,Golovin Airport,Golovin,AK,64.5506,-163.0072,31941,6431,3
+SHH,Shishmaref Airport,Shishmaref,AK,66.2494,-166.0894,34805,6429,2
+KVL,Kivalina Airport,Kivalina,AK,67.7361,-164.5636,32844,6415,3
+MMH,Mammoth Lakes Airport,Mammoth Lakes,CA,37.6311,-118.8514,33388,6337,2
+WTK,Noatak Airport,Noatak,AK,67.5611,-162.9806,31464,6334,2
+KAE,Kake Seaplane Base,Kake,AK,56.9733,-133.9439,32610,6283,2
+SHG,Shungnak Airport,Shungnak,AK,66.8881,-157.1625,34804,6248,3
+KWT,Kwethluk Airport,Kwethluk,AK,60.7903,-161.4436,32855,6238,4
+SKK,Shaktoolik Airport,Shaktoolik,AK,64.3711,-161.2239,34856,6158,3
+PUB,Pueblo Memorial,Pueblo,CO,38.29,-104.4981,34288,6155,1
+HVR,Havre City-County,Havre,MT,48.5442,-109.7592,32245,6145,1
+KWK,Kwigillingok Airport,Kwigillingok,AK,59.8756,-163.1681,32851,6124,3
+IAN,Bob Baker Memorial,Kiana,AK,66.9761,-160.4386,32268,6061,2
+GGW,Wokal Field Glasgow Valley County,Glasgow,MT,48.2128,-106.6164,31908,6051,1
+EWB,New Bedford Regional,New Bedford/Fall River,MA,41.6767,-70.9578,31615,5980,3
+WWT,Mertarvik,Newtok,AK,60.8103,-164.4994,35887,5963,3
+OLF,L. M. Clayton,Wolf Point,MT,48.0944,-105.575,33862,5926,1
+VDZ,Valdez Pioneer Field,Valdez,AK,61.1342,-146.2447,35579,5856,1
+TOG,Togiak Airport,Togiak,AK,59.0536,-160.3967,35293,5791,2
+TNK,Tununak Airport,Tununak,AK,60.5694,-165.2464,35282,5748,4
+RSH,Russian Mission Airport,Russian Mission,AK,61.775,-161.3194,34627,5726,4
+HOT,Memorial Field,Hot Springs,AR,34.4781,-93.0961,32190,5613,2
+KLG,Kalskag Airport,Kalskag,AK,61.5358,-160.3456,32719,5604,3
+BTT,Bettles Airport,Bettles,AK,66.9139,-151.5292,30783,5578,3
+VEE,Venetie Airport,Venetie,AK,67.0086,-146.3664,35581,5553,3
+BFD,Bradford Regional,Bradford,PA,41.8031,-78.64,30557,5529,2
+KTS,Brevig Mission Airport,Brevig Mission,AK,65.3319,-166.4678,32822,5459,3
+AET,Allakaket Airport,Allakaket,AK,66.5519,-152.6222,30184,5447,3
+OBU,Kobuk Airport,Kobuk,AK,66.9122,-156.8972,33806,5378,4
+DRG,Deering Airport,Deering,AK,66.0692,-162.7669,31411,5337,3
+KEB,Nanwalek Airport,Nanwalek,AK,59.3522,-151.9253,32649,5221,3
+NME,Nightmute Airport,Nightmute,AK,60.4692,-164.7042,33710,5204,4
+TLA,Teller Airport,Teller,AK,65.2403,-166.3394,35245,5099,2
+ADK,Adak,Adak Island,AK,51.8836,-176.6425,30165,5047,1
+SDP,Sand Point,Sandpoint,AK,55.3136,-160.5214,34738,4994,1
+PGM,Port Graham Airport,Port Graham,AK,59.3486,-151.8303,34088,4944,3
+MCK,McCook Ben Nelson Regional,McCook,NE,40.2064,-100.5922,33200,4915,1
+CDB,Cold Bay Airport,Cold Bay,AK,55.2058,-162.7261,30082,4896,4
+BTI,Barter Island Airport,Barter Island,AK,70.1131,-143.6536,30775,4885,2
+SOV,Seldovia Airport,Seldovia,AK,59.4439,-151.705,34942,4661,3
+KNW,New Stuyahok Airport,New Stuyahok,AK,59.4517,-157.3731,32755,4540,3
+ARC,Arctic Village Airport,Arctic Village,AK,68.1147,-145.5794,30349,4516,2
+TAL,Ralph M Calhoun Memorial,Tanana,AK,65.1744,-152.1081,35124,4509,1
+LPS,Lopez Island Airport,Lopez Island,WA,48.4839,-122.9378,33055,4505,6
+AGN,Angoon Seaplane Base,Angoon,AK,57.5039,-134.5833,30204,4328,2
+IPT,Williamsport Regional,Williamsport,PA,41.2417,-76.9219,32365,4149,1
+ELD,South Arkansas Regional at Goodwin Field,El Dorado,AR,33.2211,-92.8117,31531,4025,2
+GDV,Dawson Community,Glendive,MT,47.1386,-104.8072,31879,4016,1
+AKI,Akiak Airport,Akiak,AK,60.9028,-161.2306,30241,3943,4
+KMO,Manokatak Seaplane Base,Manokotak,AK,58.9817,-159.0567,32737,3916,2
+JBR,Jonesboro Municipal,Jonesboro,AR,35.8283,-90.6519,32455,3899,2
+TLT,Tuluksak Airport,Tuluksak,AK,61.0878,-160.9233,35257,3858,3
+SXP,Nunam Iqua,Sheldon Point,AK,62.5206,-164.8478,35085,3672,3
+ILI,Iliamna Airport,Iliamna,AK,59.7556,-154.9178,32321,3628,4
+DHB,Deer Harbor Marina,Deer Harbor,WA,48.6208,-123.0031,36587,3621,7
+TWA,Twin Hills Airport,Twin Hills,AK,59.0744,-160.275,35385,3543,2
+HNM,Hana Airport,Hana,HI,20.7956,-156.0144,32174,3525,1
+KLN,Larsen Bay Airport,Larsen Bay,AK,57.535,-153.9767,32721,3393,1
+HUS,Hughes Airport,Hughes,AK,66.0392,-154.2647,32235,3290,2
+7AK,Akun Airport,Akun,AK,54.1447,-165.6042,36553,3254,2
+OLH,Old Harbor Airport,Old Harbor,AK,57.2183,-153.2697,33863,3236,1
+LRU,Las Cruces International,Las Cruces,NM,32.2892,-106.9219,33072,3231,1
+KAL,Kaltag Airport,Kaltag,AK,64.3189,-158.7414,32615,3200,3
+KGK,Koliganek Airport,Koliganek,AK,59.7267,-157.2603,32671,3105,3
+PIZ,Point Lay LRRS,Point Lay,AK,69.7328,-163.0053,34125,3018,1
+KYU,Koyukuk Airport,Koyukuk,AK,64.8758,-157.7306,32868,2961,3
+WNA,Napakiak Airport,Napakiak,AK,60.6903,-161.9786,35798,2933,2
+RSJ,Rosario Seaplane Base,Rosario,WA,48.6333,-122.85,34628,2730,6
+KEK,Ekwok Airport,Ekwok,AK,59.3569,-157.4711,32653,2728,3
+CDR,Chadron Municipal,Chadron,NE,42.8375,-103.0953,30925,2630,1
+JHM,Kapalua Airport,Kapalua,HI,20.9631,-156.6731,32492,2558,1
+MYU,Mekoryuk Airport,Mekoryuk,AK,60.3725,-166.2703,33579,2510,1
+CLP,Clarks Point Airport,Clarks Point,AK,58.8336,-158.5294,31053,2370,2
+NIB,Nikolai Airport,Nikolai,AK,63.0186,-154.3583,33676,2242,2
+PKA,Napaskiak Airport,Napaskiak,AK,60.7028,-161.7783,34130,2202,2
+RNT,Renton Municipal,Renton,WA,47.4931,-122.2158,34572,2164,1
+GNU,Goodnews,Goodnews Bay,AK,59.1178,-161.5736,31952,2144,3
+KNK,Kokhanok Airport,Kokhanok,AK,59.4333,-154.8025,32748,2006,2
+KOZ,Ouzinkie Airport,Ouzinkie,AK,57.9422,-152.465,32772,1942,1
+WAA,Wales Airport,Wales,AK,65.6225,-168.095,35709,1908,1
+KBC,Birch Creek Airport,Birch Creek,AK,66.2744,-145.8181,32621,1878,1
+CIK,Chalkyitsik Airport,Chalkyitsik,AK,66.645,-143.74,31007,1878,2
+CXF,Coldfoot Airport,Coldfoot,AK,67.2522,-150.2039,31214,1851,2
+TKE,Tenakee Airport,Tenakee,AK,57.7167,-135.2,35231,1826,2
+SNP,St. Paul Island,St. Paul,AK,57.1664,-170.2225,34919,1796,0
+PEC,Pelican Seaplane Base,Pelican,AK,57.95,-136.2333,34062,1780,1
+ORI,Port Lions Airport,Port Lions,AK,57.885,-152.8475,33934,1734,1
+PTH,Port Heiden Airport,Port Heiden,AK,56.9592,-158.6333,34273,1713,2
+TSM,Taos Regional,Taos,NM,36.4536,-105.6808,35342,1678,1
+KQA,Akutan Airport,Akutan,AK,54.1333,-165.7833,32786,1670,1
+HCR,Holy Cross Airport,Holy Cross,AK,62.1883,-159.775,32087,1658,1
+KLL,Levelock Airport,Levelock,AK,59.1269,-156.86,32720,1570,2
+WBQ,Beaver Airport,Beaver,AK,66.3622,-147.4064,35725,1564,2
+WSX,Westsound Airport,Westsound,WA,48.6667,-122.8833,35856,1486,4
+BLD,Boulder City Municipal,Boulder City,NV,35.9472,-114.8611,30661,1401,1
+1G4,Grand Canyon West,Peach Springs,AZ,35.9861,-113.8169,30011,1401,1
+EAA,Eagle Airport,Eagle,AK,64.7781,-141.1497,31463,1365,1
+SAD,Safford Regional1lt Duane Spalsbury Field,Safford,AZ,32.8533,-109.635,34673,1331,1
+PTU,Platinum Airport,Platinum,AK,59.0178,-161.8272,31406,1248,2
+RMP,Rampart Airport,Rampart,AK,65.5078,-150.1408,34559,1234,2
+KGX,Grayling Airport,Grayling,AK,62.8922,-160.0664,32676,1227,2
+MNT,Minto Al Wright,Minto,AK,65.1481,-149.3686,33415,1204,2
+AFW,Perot Field Fort Worth Alliance,Dallas/Fort Worth,TX,32.9903,-97.3194,30194,1196,0
+MLY,Manley Hot Springs Airport,Manley Hot Springs,AK,64.9881,-150.6475,33381,1080,2
+KCQ,Chignik Lake,Chignik,AK,56.2556,-158.7778,32631,1064,4
+SHX,Shageluk Airport,Shageluk,AK,62.6922,-159.5692,34816,1039,2
+SVS,Stevens Village Airport,Stevens Village,AK,66.0169,-149.0544,35061,938,2
+GKN,Gulkana Airport,Gulkana,AK,62.155,-145.4544,31924,899,3
+BFM,Mobile International,Mobile,AL,30.6192,-88.0658,30562,872,0
+EGX,Egegik Airport,Egegik,AK,58.1844,-157.3747,31511,871,1
+ANV,Anvik Airport,Anvik,AK,62.6472,-160.19,30313,840,1
+TCT,Takotna Airport,Takotna,AK,62.9931,-156.0297,35160,815,1
+TEK,Tatitlek Airport,Tatitlek,AK,60.8725,-146.6911,35171,794,1
+ELV,Elfin Cove Seaplane Base,Elfin Cove,AK,58.2,-136.3167,31545,785,1
+FNL,Northern Colorado Regional,Fort Collins/Loveland,CO,40.4519,-105.0114,31719,783,0
+KPV,Perryville Airport,Perryville,AK,55.9067,-159.1608,32784,765,3
+PIP,Pilot Point Airport,Pilot Point,AK,57.5803,-157.5719,34119,761,2
+AKK,Akhiok Airport,Akhiok,AK,56.9386,-154.1825,30243,732,1
+MTM,Metlakatala,Metlakatla,AK,55.1333,-131.5833,33504,725,1
+LMA,Lake Minchumina Airport,Lake Minchumina,AK,63.8858,-152.3019,33016,720,1
+CNW,TSTC Waco,Waco,TX,31.6378,-97.0742,30155,680,0
+NCN,Chenega Bay,Chenega,AK,60.0786,-147.9947,31501,678,1
+KVC,King Cove Airport,King Cove,AK,55.1164,-162.2667,32841,627,1
+CHU,Chuathbaluk Airport,Chuathbaluk,AK,61.5792,-159.2156,30996,587,1
+STG,St. George Island Airport,St. George Island,AK,56.6008,-169.5642,35012,579,1
+KCL,Chignik Lagoon Airport,Chignik Lagoon,AK,56.3108,-158.5344,32631,572,2
+A43,Trident Basin Seaplane Base,Kodiak Island,AK,57.7808,-152.3911,30056,547,0
+AKB,Atka Airport,Atka,AK,52.2206,-174.2061,30237,542,1
+KCG,Chignik Bay Airport,Chignik Bay,AK,56.3114,-158.3733,32631,538,2
+NNL,Nondalton Airport,Nondalton,AK,59.9803,-154.8392,33715,534,1
+CKD,Crooked Creek Airport,Crooked Creek,AK,61.8711,-158.1381,31028,507,1
+AXX,Angel Fire,Eagle Nest,NM,36.4219,-105.29,30455,464,1
+WSN,South Naknek 2,South Naknek,AK,58.7019,-157.0025,35853,448,1
+LKK,Kulik Lake Airport,Kulik Lake,AK,58.965,-155.0956,33003,444,1
+IRC,Circle City,Circle,AK,65.8281,-144.0761,32370,400,2
+KYK,Karluk Airport,Karluk,AK,57.5661,-154.4539,32866,398,1
+TNC,Tin City LRRS,Tin City,AK,65.5642,-167.9225,35278,384,0
+MXY,McCarthy Airport,McCarthy,AK,61.4378,-142.9025,33564,382,1
+KTB,Thorne Bay Seaplane Base,Thorne Bay,AK,55.6883,-132.535,32815,349,1
+IKO,Nikolski AS,Nikolski,AK,52.9417,-168.8492,32315,338,1
+MWH,Grant County International,Moses Lake,WA,47.2106,-119.3211,33546,328,0
+TKJ,Tok Junction,Tok,AK,63.3294,-142.9536,35236,321,2
+OWD,Norwood Memorial,Norwood,MA,42.1906,-71.1731,33984,316,1
+SLQ,Sleetmute Airport,Sleetmute,AK,61.7006,-157.1658,34880,304,0
+CEM,Central Airport,Central,AK,65.5739,-144.7808,30938,267,2
+CZN,Chisana Airport,Chisana,AK,62.0717,-142.0494,31245,232,1
+PTD,Port Alexander Airport,Port Alexander,AK,56.2472,-134.6464,34270,231,1
+HKB,Healy River,Healy,AK,63.8675,-148.9689,32141,230,1
+IGG,Igiugig Airport,Igiugig,AK,59.3242,-155.9017,32294,220,1
+UGS,Ugashik Airport,Ugashik,AK,57.5233,-157.3961,34464,199,2
+VQQ,Cecil,Jacksonville,FL,30.2167,-81.875,31136,190,0
+RDV,Red Devil Airport,Red Devil,AK,61.7881,-157.3503,34493,189,0
+IFP,Laughlin/Bullhead International,Bullhead City,AZ,35.1547,-114.5594,30590,184,0
+KWP,West Point Village,West Point,AK,57.7669,-153.55,32854,176,0
+SRV,Stony River Airport,Stony River,AK,61.7897,-156.5886,34987,166,0
+KFP,False Pass Airport,False Pass,AK,54.8478,-163.4072,32663,155,1
+CGA,Craig Seaplane Base,Craig,AK,55.4792,-133.1461,30961,144,1
+EXI,Excursion Inlet Seaplane Base,Excursion Inlet,AK,58.4208,-135.4472,31619,139,1
+HYL,Hollis Seaplane Base,Hollis,AK,55.4819,-132.6444,32253,139,1
+LUR,Cape Lisburne LRRS,Cape Lisburne,AK,68.875,-166.1111,33111,133,0
+KKB,Kitoi Bay Airport,Kitoi Bay,AK,58.1917,-152.35,32705,130,0
+UGI,Uganik Airport,Uganik,AK,57.75,-153.3167,35446,129,0
+EDA,Edna Bay Airport,Edna Bay,AK,55.9364,-133.6556,31484,121,1
+HUF,Terre Haute Regional,Terre Haute,IN,39.4506,-87.3069,32228,115,0
+KPY,Port Bailey Airport,Port Bailey,AK,57.9333,-153.0333,32785,109,0
+KMY,Moser Bay Airport,Moser Bay,AK,57.0264,-154.1436,32743,100,0
+AOS,Amook Bay Airport,Amook Bay,AK,57.4547,-153.8131,30324,97,0
+HSH,Henderson Executive,Las Vegas,NV,35.9728,-115.1344,32211,96,0
+KZB,Zachar Bay Airport,Zachar Bay,AK,57.55,-153.75,32869,88,0
+CDW,Essex County,Caldwell,NJ,40.8753,-74.2814,30927,81,0
+ALZ,Alitak Seaplane Base,Lazy Bay,AK,56.8958,-154.2458,30278,81,0
+SKW,Skwentna Airport,Skwentna,AK,61.9661,-151.1953,34863,81,0
+NKI,Naukiti Airport,Naukiti,AK,55.875,-133.2208,33693,80,0
+SYB,Seal Bay Airport,Seal Bay,AK,58.3833,-152.2333,35091,79,0
+KCC,Coffman Cove Seaplane Base,Coffman Cove,AK,56.0333,-132.9167,32633,78,0
+PUL,Port of Poulsbo Marina Moorage Seaplane Base,Poulsbo,WA,47.7339,-122.6472,34295,76,0
+KPR,Port Williams Airport,Port Williams,AK,58.4333,-152.5833,32782,70,0
+PDB,Pedro Bay Airport,Pedro Bay,AK,59.7969,-154.13,34046,68,0
+KOY,Olga Bay Seaplane Base,Olga Bay,AK,57.1622,-154.2275,32771,68,0
+SXQ,Soldotna Airport,Soldotna,AK,60.4753,-151.0397,35086,58,0
+PPV,Port Protection Airport,Port Protection,AK,56.3292,-133.6083,34229,58,0
+PTL,Port Armstrong Airport,Port Armstrong,AK,56.2961,-134.6614,34276,48,0
+NLG,Nelson Lagoon Airport,Nelson Lagoon,AK,56.0075,-161.1603,33704,46,1
+WHD,Hyder Seaplane Base,Hyder,AK,55.9036,-130.005,35754,44,0
+FLT,Flat Airport,Flat,AK,62.4528,-157.9867,31702,37,0
+VNY,Van Nuys Airport,Van Nuys,CA,34.2097,-118.49,32575,33,0
+PTA,Port Alsworth Airport,Port Alsworth,AK,60.2044,-154.3189,34268,33,1
+WWP,Whale Pass Airport,Whale Pass,AK,56.1167,-133.1167,35885,32,0
+MRB,Eastern WV Regional/Shepherd Field,Martinsburg,WV,39.4022,-77.9831,33463,28,0
+TLJ,Tatalina LRRS,Tatalina,AK,62.895,-155.9781,35250,28,0
+CKX,Chicken Airport,Chicken,AK,64.0667,-141.9514,31036,24,1
+LPW,Little Port Walter Airport,Little Port Walter,AK,56.3833,-134.8333,33057,23,0
+MYK,May Creek Airport,May Creek,AK,61.3361,-142.6858,33574,23,1
+DMN,Deming Municipal,Deming,NM,32.2625,-107.7189,31348,22,0
+6AK,Newtok Seaplane Base,Newtok,AK,60.9236,-164.6561,35887,16,0
+GON,Groton-New London,New London/Groton,CT,41.3275,-72.0458,31961,16,0
+SUA,Witham Field,Stuart,FL,27.1817,-80.2214,35030,16,0
+DVT,Phoenix - Deer Valley,Phoenix,AZ,33.6883,-112.0825,30466,14,0
+NNK,Naknek Airport,Naknek,AK,58.7347,-157.0253,33714,14,0
+DCK,Dahl Creek Airport,Dahl Creek,AK,66.9425,-156.8914,31280,14,0
+DOF,Dora Bay Airport,Dora Bay,AK,55.2333,-132.2167,31367,14,0
+WMK,Meyers Chuck Seaplane Base,Meyers Chuck,AK,55.74,-132.2533,35793,13,0
+SCF,Scottsdale,Phoenix,AZ,33.6228,-111.9106,30466,13,0
+TKF,Truckee Tahoe,Truckee,CA,39.3181,-120.1375,35232,11,0
+SQL,San Carlos Airport,San Carlos,CA,37.5119,-122.2494,34967,11,0
+TYE,Tyonek Airport,Tyonek,AK,61.0767,-151.1381,35406,10,0
+ARG,Walnut Ridge Regional,Walnut Ridge,AR,36.1247,-90.925,30352,10,0
+ENN,Nenana Municipal,Nenana,AK,64.5472,-149.0739,31559,10,0
+BDR,Bridgeport Sikorsky,Bridgeport,CT,41.1636,-73.1261,30535,10,0
+KPB,Point Baker Airport,Point Baker,AK,56.35,-133.6167,32773,8,0
+OKK,Kokomo Municipal,Kokomo/Logansport/Peru,IN,40.5278,-86.0597,33854,8,0
+KPC,Port Clarence CGS,Port Clarence,AK,65.2533,-166.8575,32774,6,0
+BFB,Blue Fox Bay Airport,Blue Fox Bay,AK,58.1833,-152.1333,30556,5,0
+KXA,Kasaan Seaplane Base,Kasaan,AK,55.5378,-132.3958,32857,5,0
+CDL,Candle 2,Candle,AK,65.9078,-161.9264,30923,4,0
+T8X,McKinney National,Dallas,TX,33.1769,-96.5889,30194,4,0
+CHP,Circle Hot Springs Airport,Circle Hot Springs,AK,65.4858,-144.6117,30991,3,0
+HYG,Hydaburg Seaplane Base,Hydaburg,AK,55.2067,-132.8267,32252,3,0
+BVU,Beluga Airport,Beluga,AK,61.1728,-151.0428,36390,3,0
+IL4,Pittsfield Penstone Municipal,Pittsfield,IL,39.6389,-90.7786,37005,2,0
+PML,Port Moller Airport,Port Moller,AK,56.0061,-160.5608,34167,1,0
+06A,Kizhuyak Bay,Kizhuyak,AK,57.7453,-152.8828,30006,1,0

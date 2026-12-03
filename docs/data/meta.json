@@ -1,0 +1,36 @@
+{
+  "source": "T-100 Domestic Segment (U.S. Carriers)",
+  "files": [
+    "T_T100D_SEGMENT_US_CARRIER_ONLY_2025.zip"
+  ],
+  "year": 2025,
+  "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "raw_rows": 455832,
+  "kept_rows": 342603,
+  "carriers": 70,
+  "airports": 719,
+  "airports_without_coords": 1,
+  "segment_passengers": 845185035,
+  "min_departures": 52,
+  "routes": 6832,
+  "has_market_ids": true,
+  "fares": {
+    "loaded": true,
+    "file": "fare_table1_2025.csv",
+    "rows": 4000,
+    "markets": 1157
+  }
+}

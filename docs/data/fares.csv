@@ -1,0 +1,1158 @@
+market1,market2,city1,city2,miles,fare,pax_per_day
+30135,34761,"Allentown/Bethlehem/Easton, PA","Sanford, FL",882,91.06,352
+30140,30194,"Albuquerque, NM","Dallas/Fort Worth, TX",580,232.67,508
+30140,30325,"Albuquerque, NM","Denver, CO",349,190.03,422
+30140,30423,"Albuquerque, NM","Austin, TX",619,231.98,276
+30140,30466,"Albuquerque, NM","Phoenix, AZ",328,195.84,638
+30140,30559,"Albuquerque, NM","Seattle, WA",1180,214.13,382
+30140,30721,"Albuquerque, NM","Boston, MA",1974,278.8,235
+30140,30852,"Albuquerque, NM","Washington, DC",1670,303.1,457
+30140,30977,"Albuquerque, NM","Chicago, IL",1121,280.12,320
+30140,31453,"Albuquerque, NM","Houston, TX",759,281.55,344
+30140,31454,"Albuquerque, NM","Orlando, FL",1553,308.65,208
+30140,31703,"Albuquerque, NM","New York City, NY",1862,269.86,427
+30140,32211,"Albuquerque, NM","Las Vegas, NV",486,192.41,545
+30140,32457,"Albuquerque, NM","San Francisco, CA",896,260.61,474
+30140,32575,"Albuquerque, NM","Los Angeles, CA",677,220.17,810
+30140,33570,"Albuquerque, NM","San Diego, CA",628,233.57,267
+30140,34057,"Albuquerque, NM","Portland, OR",1111,223.37,246
+30154,31703,"Nantucket, MA","New York City, NY",218,277.76,787
+30158,31454,"Atlantic City, NJ","Orlando, FL",852,104.14,446
+30158,31714,"Atlantic City, NJ","Fort Myers, FL",982,119.2,240
+30158,32467,"Atlantic City, NJ","Miami, FL",998,108.08,266
+30158,33195,"Atlantic City, NJ","Tampa, FL",914,95.54,239
+30158,34027,"Atlantic City, NJ","West Palm Beach/Palm Beach, FL",936,108.5,227
+30189,30194,"Colorado Springs, CO","Dallas/Fort Worth, TX",602,226.06,393
+30189,30466,"Colorado Springs, CO","Phoenix, AZ",551,199.26,355
+30189,30852,"Colorado Springs, CO","Washington, DC",1503,305.98,270
+30189,30977,"Colorado Springs, CO","Chicago, IL",917,222.29,261
+30189,32211,"Colorado Springs, CO","Las Vegas, NV",604,203.93,281
+30189,32575,"Colorado Springs, CO","Los Angeles, CA",834,236.24,252
+30194,30198,"Dallas/Fort Worth, TX","Pittsburgh, PA",1067,289.12,661
+30194,30279,"Dallas/Fort Worth, TX","Amarillo, TX",323,211.73,240
+30194,30325,"Dallas/Fort Worth, TX","Denver, CO",651,185.34,3320
+30194,30397,"Dallas/Fort Worth, TX","Atlanta, GA",731,222.31,3426
+30194,30423,"Dallas/Fort Worth, TX","Austin, TX",190,235.84,630
+30194,30436,"Dallas/Fort Worth, TX","Tucson, AZ",824,268.13,307
+30194,30466,"Dallas/Fort Worth, TX","Phoenix, AZ",879,226.69,2694
+30194,30529,"Dallas/Fort Worth, TX","Hartford, CT",1471,316.48,371
+30194,30559,"Dallas/Fort Worth, TX","Seattle, WA",1670,232.86,2132
+30194,30599,"Dallas/Fort Worth, TX","Birmingham, AL",597,260.29,477
+30194,30615,"Dallas/Fort Worth, TX","El Paso, TX",562,217.99,790
+30194,30647,"Dallas/Fort Worth, TX","Cleveland, OH",1023,265.42,715
+30194,30693,"Dallas/Fort Worth, TX","Nashville, TN",631,238.17,1538
+30194,30713,"Dallas/Fort Worth, TX","Boise, ID",1282,302.28,273
+30194,30721,"Dallas/Fort Worth, TX","Boston, MA",1562,254.53,2278
+30194,30792,"Dallas/Fort Worth, TX","Buffalo, NY",1212,271.21,356
+30194,30849,"Dallas/Fort Worth, TX","Bozeman, MT",1172,284.64,264
+30194,30852,"Dallas/Fort Worth, TX","Washington, DC",1217,231.93,3951
+30194,30977,"Dallas/Fort Worth, TX","Chicago, IL",802,206.19,4367
+30194,30994,"Dallas/Fort Worth, TX","Charleston, SC",987,273.38,407
+30194,31057,"Dallas/Fort Worth, TX","Charlotte, NC",936,274.48,1358
+30194,31066,"Dallas/Fort Worth, TX","Columbus, OH",926,294.78,654
+30194,31123,"Dallas/Fort Worth, TX","St. Louis, MO",550,227.3,1076
+30194,31136,"Dallas/Fort Worth, TX","Jacksonville, FL",918,283.89,604
+30194,31295,"Dallas/Fort Worth, TX","Detroit, MI",986,240.01,1544
+30194,31423,"Dallas/Fort Worth, TX","Des Moines, IA",624,311.28,244
+30194,31453,"Dallas/Fort Worth, TX","Houston, TX",247,212.85,1801
+30194,31454,"Dallas/Fort Worth, TX","Orlando, FL",985,210.93,3182
+30194,31481,"Dallas/Fort Worth, TX","Panama City, FL",685,246.99,349
+30194,31504,"Dallas/Fort Worth, TX","Valparaiso, FL",641,243.72,396
+30194,31638,"Dallas/Fort Worth, TX","Fresno, CA",1325,290.18,249
+30194,31650,"Dallas/Fort Worth, TX","Minneapolis/St. Paul, MN",853,243.6,1446
+30194,31703,"Dallas/Fort Worth, TX","New York City, NY",1428,255.98,6224
+30194,31714,"Dallas/Fort Worth, TX","Fort Myers, FL",1017,305.45,392
+30194,31871,"Dallas/Fort Worth, TX","Greenville/Spartanburg, SC",862,326.65,278
+30194,31884,"Dallas/Fort Worth, TX","Spokane, WA",1486,294.58,255
+30194,31986,"Dallas/Fort Worth, TX","Grand Rapids, MI",931,292.17,314
+30194,31995,"Dallas/Fort Worth, TX","Greensboro/High Point, NC",999,316.8,224
+30194,32206,"Dallas/Fort Worth, TX","Harlingen/San Benito, TX",461,210.86,244
+30194,32211,"Dallas/Fort Worth, TX","Las Vegas, NV",1067,220.48,3154
+30194,32337,"Dallas/Fort Worth, TX","Indianapolis, IN",761,231.84,907
+30194,32457,"Dallas/Fort Worth, TX","San Francisco, CA",1476,247.24,2944
+30194,32467,"Dallas/Fort Worth, TX","Miami, FL",1121,229.02,2918
+30194,32575,"Dallas/Fort Worth, TX","Los Angeles, CA",1246,246.98,6096
+30194,32600,"Dallas/Fort Worth, TX","Little Rock, AR",304,214.85,250
+30194,32896,"Dallas/Fort Worth, TX","Lubbock, TX",293,219.86,344
+30194,33044,"Dallas/Fort Worth, TX","Louisville, KY",733,263.62,449
+30194,33105,"Dallas/Fort Worth, TX","Cincinnati, OH",812,260.66,631
+30194,33158,"Dallas/Fort Worth, TX","Midland/Odessa, TX",319,246.6,327
+30194,33192,"Dallas/Fort Worth, TX","Sacramento, CA",1442,300.02,687
+30194,33195,"Dallas/Fort Worth, TX","Tampa, FL",929,215.64,1550
+30194,33198,"Dallas/Fort Worth, TX","Kansas City, MO",461,217.96,1056
+30194,33214,"Dallas/Fort Worth, TX","San Antonio, TX",247,233.22,966
+30194,33244,"Dallas/Fort Worth, TX","Memphis, TN",431,233.32,516
+30194,33316,"Dallas/Fort Worth, TX","Omaha, NE",586,251.34,452
+30194,33342,"Dallas/Fort Worth, TX","Milwaukee, WI",853,276.23,464
+30194,33495,"Dallas/Fort Worth, TX","New Orleans, LA",448,188.55,1200
+30194,33570,"Dallas/Fort Worth, TX","San Diego, CA",1182,243.16,1709
+30194,33667,"Dallas/Fort Worth, TX","Norfolk, VA",1212,267.48,399
+30194,33728,"Dallas/Fort Worth, TX","Pensacola, FL",604,227.44,363
+30194,34027,"Dallas/Fort Worth, TX","West Palm Beach/Palm Beach, FL",1102,351.06,341
+30194,34057,"Dallas/Fort Worth, TX","Portland, OR",1626,238.62,920
+30194,34100,"Dallas/Fort Worth, TX","Philadelphia, PA",1303,288.0,1556
+30194,34262,"Dallas/Fort Worth, TX","Palm Springs, CA",1137,343.14,302
+30194,34492,"Dallas/Fort Worth, TX","Raleigh/Durham, NC",1061,241.54,1054
+30194,34524,"Dallas/Fort Worth, TX","Richmond, VA",1158,306.06,419
+30194,34570,"Dallas/Fort Worth, TX","Reno, NV",1356,319.52,313
+30194,34614,"Dallas/Fort Worth, TX","Salt Lake City, UT",999,244.42,1332
+30194,34653,"Dallas/Fort Worth, TX","Tulsa, OK",238,233.19,232
+30194,34685,"Dallas/Fort Worth, TX","Savannah, GA",925,270.32,320
+30194,34986,"Dallas/Fort Worth, TX","Sarasota/Bradenton, FL",945,247.71,219
+30194,35412,"Dallas/Fort Worth, TX","Knoxville, TN",772,324.62,282
+30198,30325,"Pittsburgh, PA","Denver, CO",1290,271.21,547
+30198,30397,"Pittsburgh, PA","Atlanta, GA",526,244.26,670
+30198,30423,"Pittsburgh, PA","Austin, TX",1210,266.52,266
+30198,30466,"Pittsburgh, PA","Phoenix, AZ",1814,289.4,445
+30198,30559,"Pittsburgh, PA","Seattle, WA",2125,269.62,359
+30198,30693,"Pittsburgh, PA","Nashville, TN",462,222.34,348
+30198,30721,"Pittsburgh, PA","Boston, MA",496,182.76,931
+30198,30852,"Pittsburgh, PA","Washington, DC",210,212.25,346
+30198,30977,"Pittsburgh, PA","Chicago, IL",413,212.01,781
+30198,30994,"Pittsburgh, PA","Charleston, SC",524,152.9,239
+30198,31057,"Pittsburgh, PA","Charlotte, NC",366,324.36,250
+30198,31135,"Pittsburgh, PA","Myrtle Beach, SC",475,123.45,296
+30198,31453,"Pittsburgh, PA","Houston, TX",1131,311.24,527
+30198,31454,"Pittsburgh, PA","Orlando, FL",834,190.3,1284
+30198,31650,"Pittsburgh, PA","Minneapolis/St. Paul, MN",726,301.21,290
+30198,31703,"Pittsburgh, PA","New York City, NY",375,164.87,1646
+30198,31714,"Pittsburgh, PA","Fort Myers, FL",966,187.42,444
+30198,32211,"Pittsburgh, PA","Las Vegas, NV",1910,258.8,580
+30198,32457,"Pittsburgh, PA","San Francisco, CA",2254,328.93,461
+30198,32467,"Pittsburgh, PA","Miami, FL",1013,190.41,948
+30198,32575,"Pittsburgh, PA","Los Angeles, CA",2136,279.68,697
+30198,33195,"Pittsburgh, PA","Tampa, FL",878,172.26,740
+30198,33495,"Pittsburgh, PA","New Orleans, LA",918,228.61,202
+30198,33570,"Pittsburgh, PA","San Diego, CA",2106,261.8,250
+30198,34100,"Pittsburgh, PA","Philadelphia, PA",268,293.99,293
+30198,34492,"Pittsburgh, PA","Raleigh/Durham, NC",328,201.21,264
+30198,34614,"Pittsburgh, PA","Salt Lake City, UT",1660,338.3,201
+30198,34986,"Pittsburgh, PA","Sarasota/Bradenton, FL",912,164.54,274
+30255,30852,"Huntsville, AL","Washington, DC",641,281.01,403
+30255,31454,"Huntsville, AL","Orlando, FL",536,184.29,239
+30257,30325,"Albany, NY","Denver, CO",1610,319.89,244
+30257,30397,"Albany, NY","Atlanta, GA",853,315.46,252
+30257,30852,"Albany, NY","Washington, DC",324,230.94,357
+30257,30977,"Albany, NY","Chicago, IL",723,242.54,378
+30257,31454,"Albany, NY","Orlando, FL",1073,179.43,744
+30257,32467,"Albany, NY","Miami, FL",1225,194.39,499
+30257,32575,"Albany, NY","Los Angeles, CA",2467,351.98,267
+30257,33195,"Albany, NY","Tampa, FL",1138,212.95,292
+30325,30397,"Denver, CO","Atlanta, GA",1199,231.44,2054
+30325,30423,"Denver, CO","Austin, TX",775,190.62,1703
+30325,30436,"Denver, CO","Tucson, AZ",639,196.95,522
+30325,30466,"Denver, CO","Phoenix, AZ",602,171.2,3308
+30325,30529,"Denver, CO","Hartford, CT",1671,324.88,388
+30325,30559,"Denver, CO","Seattle, WA",1024,190.38,2292
+30325,30599,"Denver, CO","Birmingham, AL",1083,296.07,236
+30325,30615,"Denver, CO","El Paso, TX",563,160.4,368
+30325,30647,"Denver, CO","Cleveland, OH",1224,216.75,714
+30325,30693,"Denver, CO","Nashville, TN",1014,214.35,1227
+30325,30713,"Denver, CO","Boise, ID",649,206.21,461
+30325,30721,"Denver, CO","Boston, MA",1754,248.38,2320
+30325,30792,"Denver, CO","Buffalo, NY",1359,235.32,317
+30325,30849,"Denver, CO","Bozeman, MT",524,225.56,279
+30325,30852,"Denver, CO","Washington, DC",1491,249.67,3165
+30325,30977,"Denver, CO","Chicago, IL",895,192.2,3650
+30325,30994,"Denver, CO","Charleston, SC",1449,293.87,314
+30325,31003,"Denver, CO","Cedar Rapids/Iowa City, IA",692,175.65,324
+30325,31057,"Denver, CO","Charlotte, NC",1337,220.47,1042
+30325,31066,"Denver, CO","Columbus, OH",1154,257.74,557
+30325,31123,"Denver, CO","St. Louis, MO",770,204.18,1038
+30325,31136,"Denver, CO","Jacksonville, FL",1446,306.03,412
+30325,31295,"Denver, CO","Detroit, MI",1123,222.29,1239
+30325,31423,"Denver, CO","Des Moines, IA",589,194.2,364
+30325,31453,"Denver, CO","Houston, TX",883,218.76,2476
+30325,31454,"Denver, CO","Orlando, FL",1546,235.98,2221
+30325,31637,"Denver, CO","Fargo, ND",627,177.16,274
+30325,31650,"Denver, CO","Minneapolis/St. Paul, MN",680,168.52,2282
+30325,31703,"Denver, CO","New York City, NY",1659,270.24,4298
+30325,31714,"Denver, CO","Fort Myers, FL",1607,321.54,462
+30325,31775,"Denver, CO","Sioux Falls, SD",483,160.05,275
+30325,31834,"Denver, CO","Fayetteville, AR",616,190.99,265
+30325,31884,"Denver, CO","Spokane, WA",836,235.9,348
+30325,31986,"Denver, CO","Grand Rapids, MI",1015,233.08,428
+30325,32211,"Denver, CO","Las Vegas, NV",628,167.46,2635
+30325,32337,"Denver, CO","Indianapolis, IN",976,211.18,927
+30325,32457,"Denver, CO","San Francisco, CA",967,227.39,3214
+30325,32467,"Denver, CO","Miami, FL",1709,263.27,1898
+30325,32575,"Denver, CO","Los Angeles, CA",862,189.62,5255
+30325,32600,"Denver, CO","Little Rock, AR",771,206.18,240
+30325,33044,"Denver, CO","Louisville, KY",1024,282.71,263
+30325,33105,"Denver, CO","Cincinnati, OH",1069,209.7,674
+30325,33192,"Denver, CO","Sacramento, CA",909,220.36,834
+30325,33195,"Denver, CO","Tampa, FL",1506,230.76,1414
+30325,33198,"Denver, CO","Kansas City, MO",533,189.34,1060
+30325,33214,"Denver, CO","San Antonio, TX",794,205.27,848
+30325,33244,"Denver, CO","Memphis, TN",872,211.68,339
+30325,33316,"Denver, CO","Omaha, NE",472,179.8,535
+30325,33342,"Denver, CO","Milwaukee, WI",896,223.89,612
+30325,33485,"Denver, CO","Madison, WI",826,220.52,368
+30325,33495,"Denver, CO","New Orleans, LA",1062,232.89,768
+30325,33570,"Denver, CO","San Diego, CA",853,179.15,1970
+30325,33667,"Denver, CO","Norfolk, VA",1553,287.26,271
+30325,33728,"Denver, CO","Pensacola, FL",1179,209.05,366
+30325,33851,"Denver, CO","Oklahoma City, OK",495,183.14,543
+30325,34027,"Denver, CO","West Palm Beach/Palm Beach, FL",1679,302.4,272
+30325,34057,"Denver, CO","Portland, OR",991,181.8,1295
+30325,34100,"Denver, CO","Philadelphia, PA",1558,250.03,1431
+30325,34262,"Denver, CO","Palm Springs, CA",776,247.58,333
+30325,34321,"Denver, CO","Portland, ME",1782,329.21,293
+30325,34492,"Denver, CO","Raleigh/Durham, NC",1436,242.18,820
+30325,34524,"Denver, CO","Richmond, VA",1482,290.93,302
+30325,34570,"Denver, CO","Reno, NV",804,230.14,408
+30325,34614,"Denver, CO","Salt Lake City, UT",391,171.04,1613
+30325,34653,"Denver, CO","Tulsa, OK",541,200.56,343
+30325,34685,"Denver, CO","Savannah, GA",1414,266.23,262
+30325,34689,"Denver, CO","Santa Barbara, CA",916,236.17,248
+30325,34986,"Denver, CO","Sarasota/Bradenton, FL",1531,292.05,219
+30325,35096,"Denver, CO","Syracuse, NY",1492,269.27,292
+30325,35412,"Denver, CO","Knoxville, TN",1162,222.21,300
+30372,31703,"Aspen, CO","New York City, NY",1750,641.73,269
+30372,32575,"Aspen, CO","Los Angeles, CA",737,373.18,299
+30397,30423,"Atlanta, GA","Austin, TX",813,246.3,1133
+30397,30466,"Atlanta, GA","Phoenix, AZ",1587,296.06,1401
+30397,30529,"Atlanta, GA","Hartford, CT",859,274.31,574
+30397,30559,"Atlanta, GA","Seattle, WA",2182,333.77,1236
+30397,30647,"Atlanta, GA","Cleveland, OH",554,205.94,908
+30397,30693,"Atlanta, GA","Nashville, TN",214,245.23,486
+30397,30721,"Atlanta, GA","Boston, MA",952,250.14,2643
+30397,30792,"Atlanta, GA","Buffalo, NY",712,221.92,436
+30397,30852,"Atlanta, GA","Washington, DC",577,194.81,4828
+30397,30977,"Atlanta, GA","Chicago, IL",606,202.26,3716
+30397,30994,"Atlanta, GA","Charleston, SC",259,266.12,265
+30397,31057,"Atlanta, GA","Charlotte, NC",226,337.68,392
+30397,31066,"Atlanta, GA","Columbus, OH",447,235.78,680
+30397,31123,"Atlanta, GA","St. Louis, MO",484,223.6,777
+30397,31136,"Atlanta, GA","Jacksonville, FL",270,285.01,498
+30397,31295,"Atlanta, GA","Detroit, MI",594,216.3,1624
+30397,31453,"Atlanta, GA","Houston, TX",696,195.64,2547
+30397,31454,"Atlanta, GA","Orlando, FL",404,197.78,2326
+30397,31650,"Atlanta, GA","Minneapolis/St. Paul, MN",907,288.32,1098
+30397,31703,"Atlanta, GA","New York City, NY",795,209.3,8549
+30397,31714,"Atlanta, GA","Fort Myers, FL",515,248.74,502
+30397,31986,"Atlanta, GA","Grand Rapids, MI",640,309.16,267
+30397,31995,"Atlanta, GA","Greensboro/High Point, NC",306,268.56,199
+30397,32211,"Atlanta, GA","Las Vegas, NV",1747,319.88,2033
+30397,32337,"Atlanta, GA","Indianapolis, IN",432,243.01,724
+30397,32457,"Atlanta, GA","San Francisco, CA",2139,356.45,1821
+30397,32467,"Atlanta, GA","Miami, FL",594,179.68,4604
+30397,32575,"Atlanta, GA","Los Angeles, CA",1947,332.37,3338
+30397,33044,"Atlanta, GA","Louisville, KY",321,300.41,277
+30397,33105,"Atlanta, GA","Cincinnati, OH",373,247.71,504
+30397,33192,"Atlanta, GA","Sacramento, CA",2092,388.65,356
+30397,33195,"Atlanta, GA","Tampa, FL",408,203.92,1624
+30397,33198,"Atlanta, GA","Kansas City, MO",692,275.18,678
+30397,33214,"Atlanta, GA","San Antonio, TX",874,253.75,684
+30397,33244,"Atlanta, GA","Memphis, TN",332,300.0,352
+30397,33316,"Atlanta, GA","Omaha, NE",821,303.64,272
+30397,33342,"Atlanta, GA","Milwaukee, WI",669,286.82,437
+30397,33495,"Atlanta, GA","New Orleans, LA",425,204.84,910
+30397,33570,"Atlanta, GA","San Diego, CA",1892,308.61,917
+30397,33667,"Atlanta, GA","Norfolk, VA",516,243.46,492
+30397,33851,"Atlanta, GA","Oklahoma City, OK",761,306.48,290
+30397,34027,"Atlanta, GA","West Palm Beach/Palm Beach, FL",545,251.98,712
+30397,34057,"Atlanta, GA","Portland, OR",2172,311.36,530
+30397,34100,"Atlanta, GA","Philadelphia, PA",666,207.09,2142
+30397,34321,"Atlanta, GA","Portland, ME",1027,376.89,239
+30397,34492,"Atlanta, GA","Raleigh/Durham, NC",356,228.39,960
+30397,34524,"Atlanta, GA","Richmond, VA",481,264.98,528
+30397,34614,"Atlanta, GA","Salt Lake City, UT",1590,423.66,708
+30397,34986,"Atlanta, GA","Sarasota/Bradenton, FL",444,246.21,312
+30397,35096,"Atlanta, GA","Syracuse, NY",794,279.48,267
+30408,30466,"Appleton, WI","Phoenix, AZ",1463,157.69,296
+30408,33195,"Appleton, WI","Tampa, FL",1173,141.97,203
+30408,34082,"Appleton, WI","Punta Gorda, FL",1250,144.46,293
+30408,34761,"Appleton, WI","Sanford, FL",1141,137.84,283
+30423,30466,"Austin, TX","Phoenix, AZ",872,225.67,1069
+30423,30559,"Austin, TX","Seattle, WA",1770,263.94,1029
+30423,30615,"Austin, TX","El Paso, TX",528,230.69,375
+30423,30647,"Austin, TX","Cleveland, OH",1174,241.28,243
+30423,30693,"Austin, TX","Nashville, TN",756,182.51,838
+30423,30721,"Austin, TX","Boston, MA",1698,273.61,1193
+30423,30852,"Austin, TX","Washington, DC",1342,314.81,1371
+30423,30977,"Austin, TX","Chicago, IL",977,225.15,1748
+30423,31057,"Austin, TX","Charlotte, NC",1032,324.33,400
+30423,31066,"Austin, TX","Columbus, OH",1073,268.38,266
+30423,31123,"Austin, TX","St. Louis, MO",721,220.02,382
+30423,31136,"Austin, TX","Jacksonville, FL",953,238.0,250
+30423,31295,"Austin, TX","Detroit, MI",1149,290.05,536
+30423,31453,"Austin, TX","Houston, TX",148,223.01,202
+30423,31454,"Austin, TX","Orlando, FL",994,212.12,1126
+30423,31650,"Austin, TX","Minneapolis/St. Paul, MN",1042,260.97,572
+30423,31703,"Austin, TX","New York City, NY",1559,292.84,2887
+30423,32211,"Austin, TX","Las Vegas, NV",1090,198.3,1435
+30423,32337,"Austin, TX","Indianapolis, IN",919,230.6,368
+30423,32457,"Austin, TX","San Francisco, CA",1504,290.04,2009
+30423,32467,"Austin, TX","Miami, FL",1105,218.54,1162
+30423,32575,"Austin, TX","Los Angeles, CA",1242,253.74,2454
+30423,33105,"Austin, TX","Cincinnati, OH",958,230.94,252
+30423,33192,"Austin, TX","Sacramento, CA",1481,262.79,342
+30423,33195,"Austin, TX","Tampa, FL",928,225.64,567
+30423,33198,"Austin, TX","Kansas City, MO",650,217.5,368
+30423,33495,"Austin, TX","New Orleans, LA",444,166.92,544
+30423,33570,"Austin, TX","San Diego, CA",1164,221.32,901
+30423,34057,"Austin, TX","Portland, OR",1715,232.71,525
+30423,34100,"Austin, TX","Philadelphia, PA",1430,284.13,612
+30423,34492,"Austin, TX","Raleigh/Durham, NC",1162,246.52,485
+30423,34614,"Austin, TX","Salt Lake City, UT",1086,275.29,545
+30431,30721,"Asheville, NC","Boston, MA",788,162.57,288
+30431,30977,"Asheville, NC","Chicago, IL",536,208.88,235
+30431,31703,"Asheville, NC","New York City, NY",621,206.26,389
+30431,32467,"Asheville, NC","Miami, FL",677,132.49,368
+30431,33195,"Asheville, NC","Tampa, FL",519,125.36,246
+30436,30559,"Tucson, AZ","Seattle, WA",1216,232.86,441
+30436,30852,"Tucson, AZ","Washington, DC",1976,343.21,283
+30436,30977,"Tucson, AZ","Chicago, IL",1440,300.56,339
+30436,31650,"Tucson, AZ","Minneapolis/St. Paul, MN",1298,246.82,407
+30436,31703,"Tucson, AZ","New York City, NY",2173,374.08,234
+30436,32211,"Tucson, AZ","Las Vegas, NV",364,199.27,294
+30436,32457,"Tucson, AZ","San Francisco, CA",751,240.7,351
+30436,32575,"Tucson, AZ","Los Angeles, CA",453,204.67,577
+30436,34057,"Tucson, AZ","Portland, OR",1119,226.08,275
+30466,30529,"Phoenix, AZ","Hartford, CT",2213,260.2,310
+30466,30559,"Phoenix, AZ","Seattle, WA",1107,197.24,2988
+30466,30615,"Phoenix, AZ","El Paso, TX",347,202.81,299
+30466,30627,"Phoenix, AZ","Bismarck/Mandan, ND",1094,129.23,281
+30466,30647,"Phoenix, AZ","Cleveland, OH",1754,242.62,641
+30466,30693,"Phoenix, AZ","Nashville, TN",1449,275.16,930
+30466,30713,"Phoenix, AZ","Boise, ID",749,183.61,657
+30466,30721,"Phoenix, AZ","Boston, MA",2300,287.7,1544
+30466,30792,"Phoenix, AZ","Buffalo, NY",1912,285.35,230
+30466,30849,"Phoenix, AZ","Bozeman, MT",861,184.21,217
+30466,30852,"Phoenix, AZ","Washington, DC",1999,303.63,1923
+30466,30928,"Phoenix, AZ","Wichita, KS",870,212.53,218
+30466,30977,"Phoenix, AZ","Chicago, IL",1444,232.28,3776
+30466,31003,"Phoenix, AZ","Cedar Rapids/Iowa City, IA",1252,186.27,330
+30466,31057,"Phoenix, AZ","Charlotte, NC",1773,330.13,756
+30466,31066,"Phoenix, AZ","Columbus, OH",1670,307.44,494
+30466,31123,"Phoenix, AZ","St. Louis, MO",1262,256.96,800
+30466,31136,"Phoenix, AZ","Jacksonville, FL",1786,311.43,284
+30466,31295,"Phoenix, AZ","Detroit, MI",1671,267.82,1380
+30466,31423,"Phoenix, AZ","Des Moines, IA",1150,207.09,475
+30466,31453,"Phoenix, AZ","Houston, TX",1020,211.54,1574
+30466,31454,"Phoenix, AZ","Orlando, FL",1849,286.89,1191
+30466,31603,"Phoenix, AZ","Eugene, OR",971,189.8,258
+30466,31637,"Phoenix, AZ","Fargo, ND",1225,157.34,373
+30466,31638,"Phoenix, AZ","Fresno, CA",493,238.95,259
+30466,31650,"Phoenix, AZ","Minneapolis/St. Paul, MN",1276,214.02,2455
+30466,31703,"Phoenix, AZ","New York City, NY",2189,313.35,3361
+30466,31714,"Phoenix, AZ","Fort Myers, FL",1868,374.32,245
+30466,31775,"Phoenix, AZ","Sioux Falls, SD",1081,158.33,424
+30466,31884,"Phoenix, AZ","Spokane, WA",1034,228.16,546
+30466,31986,"Phoenix, AZ","Grand Rapids, MI",1574,215.88,368
+30466,32211,"Phoenix, AZ","Las Vegas, NV",271,169.66,1786
+30466,32337,"Phoenix, AZ","Indianapolis, IN",1488,289.9,661
+30466,32457,"Phoenix, AZ","San Francisco, CA",651,177.8,3618
+30466,32467,"Phoenix, AZ","Miami, FL",1972,287.1,1296
+30466,32575,"Phoenix, AZ","Los Angeles, CA",371,175.4,5166
+30466,33044,"Phoenix, AZ","Louisville, KY",1506,345.57,199
+30466,33105,"Phoenix, AZ","Cincinnati, OH",1569,239.62,512
+30466,33192,"Phoenix, AZ","Sacramento, CA",647,220.58,1080
+30466,33195,"Phoenix, AZ","Tampa, FL",1788,319.27,668
+30466,33198,"Phoenix, AZ","Kansas City, MO",1044,253.76,849
+30466,33214,"Phoenix, AZ","San Antonio, TX",843,242.14,600
+30466,33244,"Phoenix, AZ","Memphis, TN",1264,265.23,256
+30466,33316,"Phoenix, AZ","Omaha, NE",1037,215.08,708
+30466,33342,"Phoenix, AZ","Milwaukee, WI",1460,252.22,731
+30466,33485,"Phoenix, AZ","Madison, WI",1396,274.36,312
+30466,33495,"Phoenix, AZ","New Orleans, LA",1300,291.53,381
+30466,33570,"Phoenix, AZ","San Diego, CA",304,168.3,1478
+30466,33851,"Phoenix, AZ","Oklahoma City, OK",833,257.08,338
+30466,34004,"Phoenix, AZ","Everett, WA",1133,197.35,437
+30466,34057,"Phoenix, AZ","Portland, OR",1028,192.5,1882
+30466,34100,"Phoenix, AZ","Philadelphia, PA",2076,331.05,975
+30466,34108,"Phoenix, AZ","Peoria, IL",1326,151.07,206
+30466,34252,"Phoenix, AZ","Pasco/Kennewick/Richland, WA",977,197.74,237
+30466,34314,"Phoenix, AZ","Provo, UT",477,96.23,470
+30466,34492,"Phoenix, AZ","Raleigh/Durham, NC",1891,307.49,475
+30466,34524,"Phoenix, AZ","Richmond, VA",1965,279.36,225
+30466,34570,"Phoenix, AZ","Reno, NV",601,226.96,515
+30466,34614,"Phoenix, AZ","Salt Lake City, UT",507,200.96,1670
+30466,34653,"Phoenix, AZ","Tulsa, OK",935,254.96,253
+30529,30693,"Hartford, CT","Nashville, TN",852,269.8,245
+30529,30852,"Hartford, CT","Washington, DC",325,218.41,702
+30529,30977,"Hartford, CT","Chicago, IL",783,257.24,646
+30529,31057,"Hartford, CT","Charlotte, NC",644,258.23,347
+30529,31135,"Hartford, CT","Myrtle Beach, SC",664,109.41,276
+30529,31295,"Hartford, CT","Detroit, MI",549,242.68,299
+30529,31454,"Hartford, CT","Orlando, FL",1050,164.75,1431
+30529,31650,"Hartford, CT","Minneapolis/St. Paul, MN",1050,301.03,337
+30529,31714,"Hartford, CT","Fort Myers, FL",1180,157.1,475
+30529,32211,"Hartford, CT","Las Vegas, NV",2297,256.52,308
+30529,32457,"Hartford, CT","San Francisco, CA",2625,346.79,283
+30529,32467,"Hartford, CT","Miami, FL",1194,183.87,811
+30529,32575,"Hartford, CT","Los Angeles, CA",2527,322.69,431
+30529,33195,"Hartford, CT","Tampa, FL",1111,169.31,710
+30529,34027,"Hartford, CT","West Palm Beach/Palm Beach, FL",1133,193.9,445
+30529,34492,"Hartford, CT","Raleigh/Durham, NC",532,151.53,272
+30559,30647,"Seattle, WA","Cleveland, OH",2055,279.24,409
+30559,30693,"Seattle, WA","Nashville, TN",1978,292.21,754
+30559,30713,"Seattle, WA","Boise, ID",399,169.11,836
+30559,30721,"Seattle, WA","Boston, MA",2496,299.2,1606
+30559,30849,"Seattle, WA","Bozeman, MT",543,189.1,299
+30559,30852,"Seattle, WA","Washington, DC",2335,324.51,2030
+30559,30977,"Seattle, WA","Chicago, IL",1733,232.43,2274
+30559,30994,"Seattle, WA","Charleston, SC",2415,303.76,289
+30559,31057,"Seattle, WA","Charlotte, NC",2279,347.22,465
+30559,31066,"Seattle, WA","Columbus, OH",2016,262.76,380
+30559,31123,"Seattle, WA","St. Louis, MO",1709,259.73,532
+30559,31136,"Seattle, WA","Jacksonville, FL",2442,366.64,242
+30559,31295,"Seattle, WA","Detroit, MI",1927,313.01,752
+30559,31453,"Seattle, WA","Houston, TX",1894,292.05,1140
+30559,31454,"Seattle, WA","Orlando, FL",2554,327.06,1201
+30559,31638,"Seattle, WA","Fresno, CA",748,203.06,320
+30559,31650,"Seattle, WA","Minneapolis/St. Paul, MN",1399,246.45,1267
+30559,31703,"Seattle, WA","New York City, NY",2448,326.19,3197
+30559,31884,"Seattle, WA","Spokane, WA",224,180.44,766
+30559,32211,"Seattle, WA","Las Vegas, NV",867,181.94,2766
+30559,32337,"Seattle, WA","Indianapolis, IN",1866,271.1,448
+30559,32457,"Seattle, WA","San Francisco, CA",696,194.07,5628
+30559,32467,"Seattle, WA","Miami, FL",2724,306.26,1114
+30559,32575,"Seattle, WA","Los Angeles, CA",978,200.5,7087
+30559,33105,"Seattle, WA","Cincinnati, OH",1965,270.48,400
+30559,33192,"Seattle, WA","Sacramento, CA",605,180.07,1298
+30559,33195,"Seattle, WA","Tampa, FL",2520,320.0,654
+30559,33198,"Seattle, WA","Kansas City, MO",1490,266.98,522
+30559,33214,"Seattle, WA","San Antonio, TX",1774,247.89,505
+30559,33316,"Seattle, WA","Omaha, NE",1368,245.22,333
+30559,33342,"Seattle, WA","Milwaukee, WI",1694,261.12,379
+30559,33495,"Seattle, WA","New Orleans, LA",2086,275.39,489
+30559,33570,"Seattle, WA","San Diego, CA",1050,207.56,2303
+30559,33667,"Seattle, WA","Norfolk, VA",2437,367.09,246
+30559,33851,"Seattle, WA","Oklahoma City, OK",1519,255.92,336
+30559,34057,"Seattle, WA","Portland, OR",132,198.98,376
+30559,34100,"Seattle, WA","Philadelphia, PA",2378,332.5,706
+30559,34262,"Seattle, WA","Palm Springs, CA",987,237.23,692
+30559,34433,"Seattle, WA","Santa Rosa, CA",618,208.23,243
+30559,34489,"Seattle, WA","Bend/Redmond, OR",228,173.67,266
+30559,34492,"Seattle, WA","Raleigh/Durham, NC",2354,306.56,558
+30559,34570,"Seattle, WA","Reno, NV",564,200.99,434
+30559,34614,"Seattle, WA","Salt Lake City, UT",689,212.58,1274
+30559,34689,"Seattle, WA","Santa Barbara, CA",908,212.44,244
+30581,31703,"Bangor, ME","New York City, NY",393,253.78,331
+30599,30852,"Birmingham, AL","Washington, DC",682,275.27,382
+30599,30977,"Birmingham, AL","Chicago, IL",584,259.69,327
+30599,31453,"Birmingham, AL","Houston, TX",570,267.44,304
+30599,31454,"Birmingham, AL","Orlando, FL",479,243.47,391
+30599,31703,"Birmingham, AL","New York City, NY",902,329.52,411
+30599,32467,"Birmingham, AL","Miami, FL",661,236.24,288
+30599,32575,"Birmingham, AL","Los Angeles, CA",1815,356.44,251
+30599,33195,"Birmingham, AL","Tampa, FL",459,242.46,234
+30615,30852,"El Paso, TX","Washington, DC",1741,322.13,241
+30615,30977,"El Paso, TX","Chicago, IL",1237,261.38,272
+30615,31453,"El Paso, TX","Houston, TX",677,230.98,499
+30615,31454,"El Paso, TX","Orlando, FL",1516,267.55,255
+30615,31703,"El Paso, TX","New York City, NY",1944,351.86,235
+30615,32211,"El Paso, TX","Las Vegas, NV",584,175.6,490
+30615,32575,"El Paso, TX","Los Angeles, CA",715,221.16,593
+30615,33214,"El Paso, TX","San Antonio, TX",496,217.87,348
+30647,30693,"Cleveland, OH","Nashville, TN",448,217.91,340
+30647,30721,"Cleveland, OH","Boston, MA",563,206.8,714
+30647,30852,"Cleveland, OH","Washington, DC",314,213.02,619
+30647,30977,"Cleveland, OH","Chicago, IL",344,217.75,924
+30647,30994,"Cleveland, OH","Charleston, SC",595,151.1,245
+30647,31057,"Cleveland, OH","Charlotte, NC",430,263.7,380
+30647,31123,"Cleveland, OH","St. Louis, MO",498,216.66,238
+30647,31135,"Cleveland, OH","Myrtle Beach, SC",557,103.21,278
+30647,31453,"Cleveland, OH","Houston, TX",1106,256.76,537
+30647,31454,"Cleveland, OH","Orlando, FL",895,157.61,1622
+30647,31650,"Cleveland, OH","Minneapolis/St. Paul, MN",657,331.71,304
+30647,31703,"Cleveland, OH","New York City, NY",459,199.38,1535
+30647,31714,"Cleveland, OH","Fort Myers, FL",1025,164.9,817
+30647,32211,"Cleveland, OH","Las Vegas, NV",1846,215.45,872
+30647,32457,"Cleveland, OH","San Francisco, CA",2187,325.3,470
+30647,32467,"Cleveland, OH","Miami, FL",1080,185.14,1156
+30647,32575,"Cleveland, OH","Los Angeles, CA",2073,305.11,798
+30647,33195,"Cleveland, OH","Tampa, FL",927,139.58,902
+30647,33570,"Cleveland, OH","San Diego, CA",2045,296.18,246
+30647,34100,"Cleveland, OH","Philadelphia, PA",363,302.12,279
+30647,34492,"Cleveland, OH","Raleigh/Durham, NC",416,148.68,284
+30647,34986,"Cleveland, OH","Sarasota/Bradenton, FL",967,140.19,280
+30693,30721,"Nashville, TN","Boston, MA",942,204.62,1549
+30693,30852,"Nashville, TN","Washington, DC",587,220.27,1758
+30693,30977,"Nashville, TN","Chicago, IL",409,183.46,1692
+30693,30994,"Nashville, TN","Charleston, SC",439,238.32,292
+30693,31057,"Nashville, TN","Charlotte, NC",328,217.18,660
+30693,31136,"Nashville, TN","Jacksonville, FL",483,236.17,382
+30693,31295,"Nashville, TN","Detroit, MI",456,219.64,761
+30693,31453,"Nashville, TN","Houston, TX",670,249.21,976
+30693,31454,"Nashville, TN","Orlando, FL",616,206.02,1416
+30693,31481,"Nashville, TN","Panama City, FL",401,223.31,284
+30693,31650,"Nashville, TN","Minneapolis/St. Paul, MN",695,204.76,881
+30693,31703,"Nashville, TN","New York City, NY",803,190.92,3384
+30693,31714,"Nashville, TN","Fort Myers, FL",722,262.24,303
+30693,32211,"Nashville, TN","Las Vegas, NV",1587,282.57,868
+30693,32457,"Nashville, TN","San Francisco, CA",1969,330.0,815
+30693,32467,"Nashville, TN","Miami, FL",806,207.56,1526
+30693,32575,"Nashville, TN","Los Angeles, CA",1798,300.79,2068
+30693,33192,"Nashville, TN","Sacramento, CA",1917,269.77,390
+30693,33195,"Nashville, TN","Tampa, FL",624,191.72,1007
+30693,33198,"Nashville, TN","Kansas City, MO",491,246.2,389
+30693,33214,"Nashville, TN","San Antonio, TX",822,249.19,346
+30693,33342,"Nashville, TN","Milwaukee, WI",475,218.46,286
+30693,33495,"Nashville, TN","New Orleans, LA",471,219.14,444
+30693,33570,"Nashville, TN","San Diego, CA",1751,296.91,530
+30693,34057,"Nashville, TN","Portland, OR",1973,252.58,367
+30693,34100,"Nashville, TN","Philadelphia, PA",675,206.71,994
+30693,34492,"Nashville, TN","Raleigh/Durham, NC",442,208.53,620
+30693,34524,"Nashville, TN","Richmond, VA",527,240.64,250
+30693,34614,"Nashville, TN","Salt Lake City, UT",1404,341.62,424
+30693,34986,"Nashville, TN","Sarasota/Bradenton, FL",648,220.61,217
+30713,30977,"Boise, ID","Chicago, IL",1448,261.53,285
+30713,31454,"Boise, ID","Orlando, FL",2194,269.7,216
+30713,31650,"Boise, ID","Minneapolis/St. Paul, MN",1142,263.02,233
+30713,31884,"Boise, ID","Spokane, WA",287,185.39,324
+30713,32211,"Boise, ID","Las Vegas, NV",519,181.23,496
+30713,32457,"Boise, ID","San Francisco, CA",523,187.05,680
+30713,32575,"Boise, ID","Los Angeles, CA",688,195.38,1138
+30713,33192,"Boise, ID","Sacramento, CA",437,167.73,401
+30713,33570,"Boise, ID","San Diego, CA",749,186.72,446
+30713,34057,"Boise, ID","Portland, OR",344,196.4,477
+30721,30792,"Boston, MA","Buffalo, NY",395,165.75,453
+30721,30849,"Boston, MA","Bozeman, MT",1991,328.16,291
+30721,30852,"Boston, MA","Washington, DC",418,186.86,6017
+30721,30977,"Boston, MA","Chicago, IL",867,190.83,4184
+30721,30994,"Boston, MA","Charleston, SC",836,172.85,965
+30721,31057,"Boston, MA","Charlotte, NC",738,246.35,1504
+30721,31066,"Boston, MA","Columbus, OH",640,268.08,615
+30721,31123,"Boston, MA","St. Louis, MO",1047,297.67,600
+30721,31135,"Boston, MA","Myrtle Beach, SC",756,134.85,526
+30721,31136,"Boston, MA","Jacksonville, FL",1028,202.45,890
+30721,31295,"Boston, MA","Detroit, MI",632,226.66,1324
+30721,31453,"Boston, MA","Houston, TX",1609,278.9,1459
+30721,31454,"Boston, MA","Orlando, FL",1142,189.7,5066
+30721,31624,"Boston, MA","Key West, FL",1396,300.15,292
+30721,31650,"Boston, MA","Minneapolis/St. Paul, MN",1124,305.21,1268
+30721,31703,"Boston, MA","New York City, NY",209,213.58,3345
+30721,31714,"Boston, MA","Fort Myers, FL",1271,196.9,2070
+30721,31871,"Boston, MA","Greenville/Spartanburg, SC",802,224.55,248
+30721,31986,"Boston, MA","Grand Rapids, MI",740,210.03,265
+30721,32211,"Boston, MA","Las Vegas, NV",2381,318.2,1548
+30721,32323,"Boston, MA","Wilmington, NC",692,158.49,341
+30721,32337,"Boston, MA","Indianapolis, IN",818,292.15,620
+30721,32457,"Boston, MA","San Francisco, CA",2704,363.17,3383
+30721,32467,"Boston, MA","Miami, FL",1283,198.87,4484
+30721,32575,"Boston, MA","Los Angeles, CA",2611,348.13,3578
+30721,33044,"Boston, MA","Louisville, KY",829,265.31,284
+30721,33105,"Boston, MA","Cincinnati, OH",752,287.03,584
+30721,33192,"Boston, MA","Sacramento, CA",2636,280.37,384
+30721,33195,"Boston, MA","Tampa, FL",1204,186.1,2638
+30721,33198,"Boston, MA","Kansas City, MO",1256,325.0,448
+30721,33214,"Boston, MA","San Antonio, TX",1764,289.18,412
+30721,33244,"Boston, MA","Memphis, TN",1139,311.41,240
+30721,33342,"Boston, MA","Milwaukee, WI",860,246.06,466
+30721,33495,"Boston, MA","New Orleans, LA",1371,222.35,830
+30721,33570,"Boston, MA","San Diego, CA",2588,310.31,1456
+30721,33667,"Boston, MA","Norfolk, VA",487,181.3,476
+30721,34027,"Boston, MA","West Palm Beach/Palm Beach, FL",1222,212.52,1792
+30721,34057,"Boston, MA","Portland, OR",2537,309.06,649
+30721,34100,"Boston, MA","Philadelphia, PA",289,193.49,1890
+30721,34492,"Boston, MA","Raleigh/Durham, NC",625,178.73,1812
+30721,34524,"Boston, MA","Richmond, VA",486,182.67,708
+30721,34614,"Boston, MA","Salt Lake City, UT",2105,369.7,879
+30721,34685,"Boston, MA","Savannah, GA",917,184.85,623
+30721,34986,"Boston, MA","Sarasota/Bradenton, FL",1240,191.44,614
+30721,35412,"Boston, MA","Knoxville, TN",831,210.74,249
+30785,30852,"Burlington, VT","Washington, DC",441,241.85,269
+30785,31454,"Burlington, VT","Orlando, FL",1194,183.72,236
+30785,31703,"Burlington, VT","New York City, NY",266,257.9,253
+30792,30852,"Buffalo, NY","Washington, DC",296,204.11,438
+30792,30977,"Buffalo, NY","Chicago, IL",474,224.56,353
+30792,31057,"Buffalo, NY","Charlotte, NC",546,225.05,273
+30792,31453,"Buffalo, NY","Houston, TX",1297,234.95,247
+30792,31454,"Buffalo, NY","Orlando, FL",1011,162.82,1199
+30792,31650,"Buffalo, NY","Minneapolis/St. Paul, MN",735,190.16,271
+30792,31703,"Buffalo, NY","New York City, NY",326,149.01,1583
+30792,31714,"Buffalo, NY","Fort Myers, FL",1144,191.59,329
+30792,32211,"Buffalo, NY","Las Vegas, NV",1986,276.93,277
+30792,32457,"Buffalo, NY","San Francisco, CA",2309,279.44,274
+30792,32467,"Buffalo, NY","Miami, FL",1185,182.93,648
+30792,32575,"Buffalo, NY","Los Angeles, CA",2218,258.65,383
+30792,33195,"Buffalo, NY","Tampa, FL",1053,190.4,518
+30792,34492,"Buffalo, NY","Raleigh/Durham, NC",487,153.16,232
+30849,30852,"Bozeman, MT","Washington, DC",1805,310.32,290
+30849,30977,"Bozeman, MT","Chicago, IL",1198,235.32,342
+30849,31650,"Bozeman, MT","Minneapolis/St. Paul, MN",874,225.93,356
+30849,31703,"Bozeman, MT","New York City, NY",1921,344.13,460
+30849,32457,"Bozeman, MT","San Francisco, CA",807,262.84,280
+30849,32575,"Bozeman, MT","Los Angeles, CA",908,269.16,337
+30852,30868,"Washington, DC","Columbia, SC",438,236.44,285
+30852,30977,"Washington, DC","Chicago, IL",622,205.76,4770
+30852,30994,"Washington, DC","Charleston, SC",472,213.4,1018
+30852,31057,"Washington, DC","Charlotte, NC",361,205.85,1556
+30852,31066,"Washington, DC","Columbus, OH",337,208.27,743
+30852,31123,"Washington, DC","St. Louis, MO",738,231.42,1140
+30852,31135,"Washington, DC","Myrtle Beach, SC",399,199.29,338
+30852,31136,"Washington, DC","Jacksonville, FL",663,228.42,1182
+30852,31267,"Washington, DC","Dayton, OH",406,238.23,243
+30852,31295,"Washington, DC","Detroit, MI",409,206.16,1683
+30852,31423,"Washington, DC","Des Moines, IA",910,281.72,272
+30852,31453,"Washington, DC","Houston, TX",1246,243.49,2848
+30852,31454,"Washington, DC","Orlando, FL",787,171.91,5550
+30852,31504,"Washington, DC","Valparaiso, FL",819,257.12,323
+30852,31624,"Washington, DC","Key West, FL",1050,299.28,293
+30852,31650,"Washington, DC","Minneapolis/St. Paul, MN",936,232.24,1799
+30852,31703,"Washington, DC","New York City, NY",249,207.5,2392
+30852,31714,"Washington, DC","Fort Myers, FL",919,239.72,1009
+30852,31871,"Washington, DC","Greenville/Spartanburg, SC",426,216.24,405
+30852,31986,"Washington, DC","Grand Rapids, MI",528,252.83,295
+30852,32211,"Washington, DC","Las Vegas, NV",2106,290.35,2278
+30852,32337,"Washington, DC","Indianapolis, IN",516,219.74,1017
+30852,32448,"Washington, DC","Jackson/Vicksburg, MS",888,250.06,245
+30852,32457,"Washington, DC","San Francisco, CA",2457,376.15,3205
+30852,32467,"Washington, DC","Miami, FL",946,186.26,5702
+30852,32575,"Washington, DC","Los Angeles, CA",2329,313.32,4709
+30852,33044,"Washington, DC","Louisville, KY",495,213.72,565
+30852,33105,"Washington, DC","Cincinnati, OH",430,198.42,707
+30852,33192,"Washington, DC","Sacramento, CA",2395,310.23,612
+30852,33195,"Washington, DC","Tampa, FL",842,204.11,2701
+30852,33198,"Washington, DC","Kansas City, MO",966,260.22,910
+30852,33214,"Washington, DC","San Antonio, TX",1407,271.01,1038
+30852,33244,"Washington, DC","Memphis, TN",787,271.01,484
+30852,33316,"Washington, DC","Omaha, NE",1025,273.45,387
+30852,33342,"Washington, DC","Milwaukee, WI",641,229.38,609
+30852,33485,"Washington, DC","Madison, WI",714,275.99,284
+30852,33495,"Washington, DC","New Orleans, LA",998,226.48,1491
+30852,33570,"Washington, DC","San Diego, CA",2295,309.36,1752
+30852,33728,"Washington, DC","Pensacola, FL",846,284.93,304
+30852,33851,"Washington, DC","Oklahoma City, OK",1180,279.24,388
+30852,34027,"Washington, DC","West Palm Beach/Palm Beach, FL",883,204.34,1350
+30852,34057,"Washington, DC","Portland, OR",2358,343.36,725
+30852,34262,"Washington, DC","Palm Springs, CA",2230,381.33,247
+30852,34321,"Washington, DC","Portland, ME",493,230.3,583
+30852,34492,"Washington, DC","Raleigh/Durham, NC",256,201.06,974
+30852,34570,"Washington, DC","Reno, NV",2286,345.39,247
+30852,34576,"Washington, DC","Rochester, NY",296,213.5,271
+30852,34614,"Washington, DC","Salt Lake City, UT",1865,350.73,1081
+30852,34685,"Washington, DC","Savannah, GA",548,216.54,591
+30852,34986,"Washington, DC","Sarasota/Bradenton, FL",880,240.94,544
+30852,35412,"Washington, DC","Knoxville, TN",464,238.11,311
+30868,31703,"Columbia, SC","New York City, NY",640,239.3,306
+30928,32211,"Wichita, KS","Las Vegas, NV",986,195.06,222
+30977,30994,"Chicago, IL","Charleston, SC",760,249.8,569
+30977,31057,"Chicago, IL","Charlotte, NC",599,208.01,1546
+30977,31066,"Chicago, IL","Columbus, OH",296,223.3,826
+30977,31123,"Chicago, IL","St. Louis, MO",258,234.04,684
+30977,31135,"Chicago, IL","Myrtle Beach, SC",753,184.77,379
+30977,31136,"Chicago, IL","Jacksonville, FL",864,257.76,678
+30977,31295,"Chicago, IL","Detroit, MI",235,213.12,939
+30977,31423,"Chicago, IL","Des Moines, IA",306,218.9,240
+30977,31453,"Chicago, IL","Houston, TX",945,212.47,3066
+30977,31454,"Chicago, IL","Orlando, FL",1005,192.58,4560
+30977,31481,"Chicago, IL","Panama City, FL",810,221.38,276
+30977,31624,"Chicago, IL","Key West, FL",1251,329.02,233
+30977,31650,"Chicago, IL","Minneapolis/St. Paul, MN",349,201.17,2128
+30977,31703,"Chicago, IL","New York City, NY",773,206.28,10400
+30977,31714,"Chicago, IL","Fort Myers, FL",1120,231.2,2063
+30977,31834,"Chicago, IL","Fayetteville, AR",522,238.9,273
+30977,31871,"Chicago, IL","Greenville/Spartanburg, SC",577,235.86,319
+30977,31884,"Chicago, IL","Spokane, WA",1511,235.01,265
+30977,31995,"Chicago, IL","Greensboro/High Point, NC",589,220.97,280
+30977,32070,"Chicago, IL","Harrisburg, PA",594,258.09,271
+30977,32211,"Chicago, IL","Las Vegas, NV",1521,222.45,3614
+30977,32337,"Chicago, IL","Indianapolis, IN",177,200.24,246
+30977,32441,"Chicago, IL","Jackson, WY",1173,343.5,230
+30977,32457,"Chicago, IL","San Francisco, CA",1855,290.58,3886
+30977,32467,"Chicago, IL","Miami, FL",1197,214.77,4536
+30977,32575,"Chicago, IL","Los Angeles, CA",1750,261.09,5987
+30977,32600,"Chicago, IL","Little Rock, AR",552,218.25,252
+30977,33044,"Chicago, IL","Louisville, KY",286,217.46,321
+30977,33105,"Chicago, IL","Cincinnati, OH",264,223.18,480
+30977,33192,"Chicago, IL","Sacramento, CA",1790,319.62,572
+30977,33195,"Chicago, IL","Tampa, FL",1012,191.6,2625
+30977,33198,"Chicago, IL","Kansas City, MO",404,230.52,1097
+30977,33214,"Chicago, IL","San Antonio, TX",1041,267.22,748
+30977,33244,"Chicago, IL","Memphis, TN",491,222.92,508
+30977,33316,"Chicago, IL","Omaha, NE",423,216.77,499
+30977,33495,"Chicago, IL","New Orleans, LA",837,206.47,1228
+30977,33570,"Chicago, IL","San Diego, CA",1728,252.4,1917
+30977,33667,"Chicago, IL","Norfolk, VA",717,233.34,406
+30977,33728,"Chicago, IL","Pensacola, FL",794,214.51,349
+30977,33851,"Chicago, IL","Oklahoma City, OK",693,251.85,322
+30977,34027,"Chicago, IL","West Palm Beach/Palm Beach, FL",1144,266.86,678
+30977,34057,"Chicago, IL","Portland, OR",1751,249.8,1051
+30977,34100,"Chicago, IL","Philadelphia, PA",678,224.49,2325
+30977,34262,"Chicago, IL","Palm Springs, CA",1657,334.02,403
+30977,34321,"Chicago, IL","Portland, ME",900,244.9,340
+30977,34492,"Chicago, IL","Raleigh/Durham, NC",646,207.74,1309
+30977,34524,"Chicago, IL","Richmond, VA",642,254.28,442
+30977,34570,"Chicago, IL","Reno, NV",1680,324.92,298
+30977,34576,"Chicago, IL","Rochester, NY",528,238.72,264
+30977,34614,"Chicago, IL","Salt Lake City, UT",1259,310.54,970
+30977,34653,"Chicago, IL","Tulsa, OK",585,241.98,256
+30977,34685,"Chicago, IL","Savannah, GA",773,253.04,468
+30977,34986,"Chicago, IL","Sarasota/Bradenton, FL",1050,266.49,521
+30977,35096,"Chicago, IL","Syracuse, NY",607,237.26,303
+30977,35412,"Chicago, IL","Knoxville, TN",475,222.28,372
+30990,31703,"Charlottesville, VA","New York City, NY",324,263.57,240
+30994,31295,"Charleston, SC","Detroit, MI",667,247.36,248
+30994,31453,"Charleston, SC","Houston, TX",928,301.03,246
+30994,31650,"Charleston, SC","Minneapolis/St. Paul, MN",1087,238.55,312
+30994,31703,"Charleston, SC","New York City, NY",677,189.56,1971
+30994,32467,"Charleston, SC","Miami, FL",489,168.44,486
+30994,32575,"Charleston, SC","Los Angeles, CA",2206,324.42,316
+30994,33195,"Charleston, SC","Tampa, FL",370,165.28,239
+30994,34100,"Charleston, SC","Philadelphia, PA",550,236.27,477
+31003,34082,"Cedar Rapids/Iowa City, IA","Punta Gorda, FL",1170,113.63,209
+31057,31123,"Charlotte, NC","St. Louis, MO",575,239.2,380
+31057,31295,"Charlotte, NC","Detroit, MI",500,221.87,737
+31057,31453,"Charlotte, NC","Houston, TX",920,217.36,954
+31057,31454,"Charlotte, NC","Orlando, FL",468,208.03,1205
+31057,31650,"Charlotte, NC","Minneapolis/St. Paul, MN",930,241.8,690
+31057,31703,"Charlotte, NC","New York City, NY",576,190.77,3995
+31057,31714,"Charlotte, NC","Fort Myers, FL",600,262.59,308
+31057,32211,"Charlotte, NC","Las Vegas, NV",1916,322.9,862
+31057,32337,"Charlotte, NC","Indianapolis, IN",427,309.68,326
+31057,32457,"Charlotte, NC","San Francisco, CA",2296,368.55,648
+31057,32467,"Charlotte, NC","Miami, FL",650,213.44,1590
+31057,32575,"Charlotte, NC","Los Angeles, CA",2125,331.27,1197
+31057,33192,"Charlotte, NC","Sacramento, CA",2244,299.12,238
+31057,33195,"Charlotte, NC","Tampa, FL",507,237.26,727
+31057,33198,"Charlotte, NC","Kansas City, MO",808,259.88,329
+31057,33214,"Charlotte, NC","San Antonio, TX",1095,270.48,336
+31057,33244,"Charlotte, NC","Memphis, TN",511,312.11,197
+31057,33342,"Charlotte, NC","Milwaukee, WI",651,265.83,248
+31057,33495,"Charlotte, NC","New Orleans, LA",650,230.82,400
+31057,33570,"Charlotte, NC","San Diego, CA",2077,321.55,444
+31057,34027,"Charlotte, NC","West Palm Beach/Palm Beach, FL",590,304.85,320
+31057,34057,"Charlotte, NC","Portland, OR",2282,336.62,245
+31057,34100,"Charlotte, NC","Philadelphia, PA",449,212.48,1004
+31057,34614,"Charlotte, NC","Salt Lake City, UT",1727,320.44,386
+31066,31453,"Columbus, OH","Houston, TX",1000,306.07,418
+31066,31454,"Columbus, OH","Orlando, FL",802,191.06,1130
+31066,31650,"Columbus, OH","Minneapolis/St. Paul, MN",626,291.45,369
+31066,31703,"Columbus, OH","New York City, NY",519,203.33,1632
+31066,31714,"Columbus, OH","Fort Myers, FL",930,214.12,461
+31066,32211,"Columbus, OH","Las Vegas, NV",1771,256.21,585
+31066,32457,"Columbus, OH","San Francisco, CA",2120,322.85,387
+31066,32467,"Columbus, OH","Miami, FL",990,193.66,932
+31066,32575,"Columbus, OH","Los Angeles, CA",1995,275.6,737
+31066,33195,"Columbus, OH","Tampa, FL",829,196.38,598
+31066,33570,"Columbus, OH","San Diego, CA",1964,279.48,242
+31066,34100,"Columbus, OH","Philadelphia, PA",406,332.64,286
+31066,34986,"Columbus, OH","Sarasota/Bradenton, FL",869,202.25,260
+31123,31136,"St. Louis, MO","Jacksonville, FL",753,215.79,230
+31123,31295,"St. Louis, MO","Detroit, MI",440,235.95,376
+31123,31453,"St. Louis, MO","Houston, TX",687,253.8,682
+31123,31454,"St. Louis, MO","Orlando, FL",882,219.51,1144
+31123,31650,"St. Louis, MO","Minneapolis/St. Paul, MN",448,239.52,508
+31123,31703,"St. Louis, MO","New York City, NY",929,226.58,1502
+31123,31714,"St. Louis, MO","Fort Myers, FL",979,254.91,356
+31123,32211,"St. Louis, MO","Las Vegas, NV",1371,257.96,815
+31123,32457,"St. Louis, MO","San Francisco, CA",1735,300.12,522
+31123,32467,"St. Louis, MO","Miami, FL",1068,249.57,804
+31123,32575,"St. Louis, MO","Los Angeles, CA",1592,280.32,992
+31123,33195,"St. Louis, MO","Tampa, FL",869,237.38,503
+31123,33214,"St. Louis, MO","San Antonio, TX",786,260.19,256
+31123,33495,"St. Louis, MO","New Orleans, LA",604,261.76,256
+31123,33570,"St. Louis, MO","San Diego, CA",1557,286.71,360
+31123,34057,"St. Louis, MO","Portland, OR",1708,264.03,253
+31123,34100,"St. Louis, MO","Philadelphia, PA",814,286.03,404
+31123,34492,"St. Louis, MO","Raleigh/Durham, NC",668,254.06,273
+31123,34614,"St. Louis, MO","Salt Lake City, UT",1156,325.62,296
+31135,31295,"Myrtle Beach, SC","Detroit, MI",636,153.93,338
+31135,31703,"Myrtle Beach, SC","New York City, NY",601,147.16,1064
+31135,34100,"Myrtle Beach, SC","Philadelphia, PA",474,162.09,298
+31136,31295,"Jacksonville, FL","Detroit, MI",813,275.55,282
+31136,31453,"Jacksonville, FL","Houston, TX",816,290.33,332
+31136,31650,"Jacksonville, FL","Minneapolis/St. Paul, MN",1174,280.03,250
+31136,31703,"Jacksonville, FL","New York City, NY",858,212.43,1958
+31136,32211,"Jacksonville, FL","Las Vegas, NV",1964,296.34,326
+31136,32457,"Jacksonville, FL","San Francisco, CA",2366,357.53,197
+31136,32467,"Jacksonville, FL","Miami, FL",335,264.7,312
+31136,32575,"Jacksonville, FL","Los Angeles, CA",2152,336.12,386
+31136,33667,"Jacksonville, FL","Norfolk, VA",546,169.04,250
+31136,34100,"Jacksonville, FL","Philadelphia, PA",742,220.39,602
+31295,31453,"Detroit, MI","Houston, TX",1092,209.3,1189
+31295,31454,"Detroit, MI","Orlando, FL",957,192.89,2648
+31295,31650,"Detroit, MI","Minneapolis/St. Paul, MN",528,257.13,761
+31295,31703,"Detroit, MI","New York City, NY",540,201.59,3244
+31295,31714,"Detroit, MI","Fort Myers, FL",1084,228.84,1180
+31295,32211,"Detroit, MI","Las Vegas, NV",1749,256.06,1642
+31295,32457,"Detroit, MI","San Francisco, CA",2079,396.66,1034
+31295,32467,"Detroit, MI","Miami, FL",1145,205.64,2564
+31295,32575,"Detroit, MI","Los Angeles, CA",1979,332.92,1797
+31295,33195,"Detroit, MI","Tampa, FL",983,190.26,1475
+31295,33198,"Detroit, MI","Kansas City, MO",629,345.69,336
+31295,33214,"Detroit, MI","San Antonio, TX",1214,309.22,310
+31295,33244,"Detroit, MI","Memphis, TN",610,250.47,255
+31295,33495,"Detroit, MI","New Orleans, LA",926,220.03,461
+31295,33570,"Detroit, MI","San Diego, CA",1956,357.21,604
+31295,34027,"Detroit, MI","West Palm Beach/Palm Beach, FL",1086,301.22,325
+31295,34057,"Detroit, MI","Portland, OR",1953,388.32,294
+31295,34100,"Detroit, MI","Philadelphia, PA",453,232.28,726
+31295,34492,"Detroit, MI","Raleigh/Durham, NC",501,224.8,498
+31295,34614,"Detroit, MI","Salt Lake City, UT",1481,395.55,366
+31295,34986,"Detroit, MI","Sarasota/Bradenton, FL",1022,308.31,270
+31423,31454,"Des Moines, IA","Orlando, FL",1141,244.56,243
+31423,31703,"Des Moines, IA","New York City, NY",1054,262.4,301
+31423,32211,"Des Moines, IA","Las Vegas, NV",1216,183.96,315
+31423,32467,"Des Moines, IA","Miami, FL",1327,248.7,265
+31423,32575,"Des Moines, IA","Los Angeles, CA",1447,236.86,294
+31423,33195,"Des Moines, IA","Tampa, FL",1127,175.91,203
+31423,34082,"Des Moines, IA","Punta Gorda, FL",1206,131.12,206
+31453,31454,"Houston, TX","Orlando, FL",854,195.2,2326
+31453,31481,"Houston, TX","Panama City, FL",572,225.76,267
+31453,31650,"Houston, TX","Minneapolis/St. Paul, MN",1057,256.93,818
+31453,31703,"Houston, TX","New York City, NY",1465,244.76,4767
+31453,31714,"Houston, TX","Fort Myers, FL",861,227.93,278
+31453,32206,"Houston, TX","Harlingen/San Benito, TX",295,150.29,269
+31453,32211,"Houston, TX","Las Vegas, NV",1235,225.16,2304
+31453,32337,"Houston, TX","Indianapolis, IN",861,276.48,522
+31453,32457,"Houston, TX","San Francisco, CA",1649,329.6,1700
+31453,32467,"Houston, TX","Miami, FL",966,190.2,2552
+31453,32575,"Houston, TX","Los Angeles, CA",1390,221.04,4028
+31453,32600,"Houston, TX","Little Rock, AR",393,212.38,241
+31453,32896,"Houston, TX","Lubbock, TX",474,230.27,244
+31453,33044,"Houston, TX","Louisville, KY",803,283.48,274
+31453,33105,"Houston, TX","Cincinnati, OH",886,244.32,443
+31453,33158,"Houston, TX","Midland/Odessa, TX",441,280.98,725
+31453,33192,"Houston, TX","Sacramento, CA",1624,320.86,419
+31453,33195,"Houston, TX","Tampa, FL",787,202.56,984
+31453,33198,"Houston, TX","Kansas City, MO",666,259.55,625
+31453,33214,"Houston, TX","San Antonio, TX",192,230.58,238
+31453,33244,"Houston, TX","Memphis, TN",484,213.8,459
+31453,33316,"Houston, TX","Omaha, NE",804,278.0,266
+31453,33342,"Houston, TX","Milwaukee, WI",1004,269.32,288
+31453,33495,"Houston, TX","New Orleans, LA",305,199.58,1092
+31453,33570,"Houston, TX","San Diego, CA",1313,298.27,845
+31453,33667,"Houston, TX","Norfolk, VA",1209,282.86,280
+31453,33728,"Houston, TX","Pensacola, FL",489,212.7,238
+31453,33851,"Houston, TX","Oklahoma City, OK",419,233.14,532
+31453,34027,"Houston, TX","West Palm Beach/Palm Beach, FL",956,316.82,209
+31453,34057,"Houston, TX","Portland, OR",1844,271.03,534
+31453,34100,"Houston, TX","Philadelphia, PA",1336,254.68,1061
+31453,34492,"Houston, TX","Raleigh/Durham, NC",1050,269.57,633
+31453,34524,"Houston, TX","Richmond, VA",1166,280.32,293
+31453,34614,"Houston, TX","Salt Lake City, UT",1214,314.46,778
+31453,34653,"Houston, TX","Tulsa, OK",453,236.62,457
+31453,34685,"Houston, TX","Savannah, GA",853,269.65,239
+31453,35412,"Houston, TX","Knoxville, TN",782,264.65,239
+31454,31650,"Orlando, FL","Minneapolis/St. Paul, MN",1310,201.61,2120
+31454,31703,"Orlando, FL","New York City, NY",989,174.21,12550
+31454,31986,"Orlando, FL","Grand Rapids, MI",1024,199.59,417
+31454,32211,"Orlando, FL","Las Vegas, NV",2039,255.2,1321
+31454,32244,"Orlando, FL","New Haven, CT",1005,99.0,426
+31454,32337,"Orlando, FL","Indianapolis, IN",829,198.22,1316
+31454,32457,"Orlando, FL","San Francisco, CA",2446,318.57,1331
+31454,32467,"Orlando, FL","Miami, FL",192,151.74,445
+31454,32575,"Orlando, FL","Los Angeles, CA",2218,276.2,2910
+31454,33044,"Orlando, FL","Louisville, KY",719,208.28,500
+31454,33105,"Orlando, FL","Cincinnati, OH",757,172.16,1173
+31454,33192,"Orlando, FL","Sacramento, CA",2408,266.24,446
+31454,33198,"Orlando, FL","Kansas City, MO",1072,228.9,946
+31454,33214,"Orlando, FL","San Antonio, TX",1041,220.57,702
+31454,33244,"Orlando, FL","Memphis, TN",684,200.42,529
+31454,33316,"Orlando, FL","Omaha, NE",1211,262.92,385
+31454,33342,"Orlando, FL","Milwaukee, WI",1066,212.14,907
+31454,33485,"Orlando, FL","Madison, WI",1109,234.31,261
+31454,33495,"Orlando, FL","New Orleans, LA",551,180.98,954
+31454,33570,"Orlando, FL","San Diego, CA",2149,269.71,750
+31454,33667,"Orlando, FL","Norfolk, VA",662,178.46,498
+31454,33728,"Orlando, FL","Pensacola, FL",381,126.6,222
+31454,33851,"Orlando, FL","Oklahoma City, OK",1069,272.67,321
+31454,33933,"Orlando, FL","Worcester, MA",1091,180.6,242
+31454,34057,"Orlando, FL","Portland, OR",2534,281.61,556
+31454,34100,"Orlando, FL","Philadelphia, PA",862,177.02,3454
+31454,34321,"Orlando, FL","Portland, ME",1214,178.22,342
+31454,34492,"Orlando, FL","Raleigh/Durham, NC",534,162.25,1418
+31454,34524,"Orlando, FL","Richmond, VA",667,153.17,748
+31454,34576,"Orlando, FL","Rochester, NY",1033,178.72,444
+31454,34614,"Orlando, FL","Salt Lake City, UT",1931,306.45,1024
+31454,34653,"Orlando, FL","Tulsa, OK",1005,261.89,233
+31454,35096,"Orlando, FL","Syracuse, NY",1053,178.46,592
+31454,35356,"Orlando, FL","Trenton, NJ",896,112.62,370
+31503,31703,"Eagle, CO","New York City, NY",1746,558.06,446
+31503,32467,"Eagle, CO","Miami, FL",1810,525.67,309
+31504,31650,"Valparaiso, FL","Minneapolis/St. Paul, MN",1058,180.74,323
+31504,33105,"Valparaiso, FL","Cincinnati, OH",600,112.04,338
+31603,32457,"Eugene, OR","San Francisco, CA",471,206.68,321
+31603,32575,"Eugene, OR","Los Angeles, CA",776,190.4,509
+31624,31703,"Key West, FL","New York City, NY",1235,319.47,323
+31624,34100,"Key West, FL","Philadelphia, PA",1121,342.34,241
+31638,32211,"Fresno, CA","Las Vegas, NV",259,137.79,403
+31638,33570,"Fresno, CA","San Diego, CA",314,160.64,325
+31638,34057,"Fresno, CA","Portland, OR",626,187.23,230
+31648,31650,"Kalispell, MT","Minneapolis/St. Paul, MN",1025,215.77,246
+31648,32575,"Kalispell, MT","Los Angeles, CA",1027,310.36,269
+31650,31703,"Minneapolis/St. Paul, MN","New York City, NY",1057,278.34,2420
+31650,31714,"Minneapolis/St. Paul, MN","Fort Myers, FL",1416,217.94,1432
+31650,31884,"Minneapolis/St. Paul, MN","Spokane, WA",1175,247.83,249
+31650,31986,"Minneapolis/St. Paul, MN","Grand Rapids, MI",408,264.35,305
+31650,32206,"Minneapolis/St. Paul, MN","Harlingen/San Benito, TX",1310,172.66,392
+31650,32211,"Minneapolis/St. Paul, MN","Las Vegas, NV",1299,200.27,1875
+31650,32337,"Minneapolis/St. Paul, MN","Indianapolis, IN",503,303.47,400
+31650,32457,"Minneapolis/St. Paul, MN","San Francisco, CA",1589,279.76,1409
+31650,32467,"Minneapolis/St. Paul, MN","Miami, FL",1501,234.88,1364
+31650,32575,"Minneapolis/St. Paul, MN","Los Angeles, CA",1535,274.41,1957
+31650,33105,"Minneapolis/St. Paul, MN","Cincinnati, OH",596,311.56,318
+31650,33192,"Minneapolis/St. Paul, MN","Sacramento, CA",1517,347.46,287
+31650,33195,"Minneapolis/St. Paul, MN","Tampa, FL",1306,202.3,1140
+31650,33198,"Minneapolis/St. Paul, MN","Kansas City, MO",393,311.54,326
+31650,33214,"Minneapolis/St. Paul, MN","San Antonio, TX",1097,284.72,335
+31650,33342,"Minneapolis/St. Paul, MN","Milwaukee, WI",297,276.01,260
+31650,33495,"Minneapolis/St. Paul, MN","New Orleans, LA",1040,253.22,368
+31650,33570,"Minneapolis/St. Paul, MN","San Diego, CA",1532,266.7,914
+31650,34027,"Minneapolis/St. Paul, MN","West Palm Beach/Palm Beach, FL",1451,245.77,299
+31650,34057,"Minneapolis/St. Paul, MN","Portland, OR",1426,235.44,750
+31650,34100,"Minneapolis/St. Paul, MN","Philadelphia, PA",980,275.33,699
+31650,34262,"Minneapolis/St. Paul, MN","Palm Springs, CA",1454,274.1,446
+31650,34321,"Minneapolis/St. Paul, MN","Portland, ME",1136,203.21,387
+31650,34492,"Minneapolis/St. Paul, MN","Raleigh/Durham, NC",980,251.96,506
+31650,34524,"Minneapolis/St. Paul, MN","Richmond, VA",969,224.66,264
+31650,34614,"Minneapolis/St. Paul, MN","Salt Lake City, UT",991,321.06,551
+31650,34685,"Minneapolis/St. Paul, MN","Savannah, GA",1092,251.75,241
+31650,34986,"Minneapolis/St. Paul, MN","Sarasota/Bradenton, FL",1342,206.95,379
+31703,31714,"New York City, NY","Fort Myers, FL",1116,204.1,3151
+31703,31834,"New York City, NY","Fayetteville, AR",1166,307.05,349
+31703,31871,"New York City, NY","Greenville/Spartanburg, SC",643,213.1,697
+31703,31986,"New York City, NY","Grand Rapids, MI",656,251.51,462
+31703,31995,"New York City, NY","Greensboro/High Point, NC",481,201.78,648
+31703,32211,"New York City, NY","Las Vegas, NV",2282,313.54,4730
+31703,32323,"New York City, NY","Wilmington, NC",522,202.42,520
+31703,32337,"New York City, NY","Indianapolis, IN",701,206.04,1702
+31703,32441,"New York City, NY","Jackson, WY",1910,521.04,305
+31703,32457,"New York City, NY","San Francisco, CA",2619,468.45,8483
+31703,32467,"New York City, NY","Miami, FL",1118,200.88,17612
+31703,32575,"New York City, NY","Los Angeles, CA",2510,428.37,12314
+31703,32600,"New York City, NY","Little Rock, AR",1112,285.67,256
+31703,33044,"New York City, NY","Louisville, KY",699,242.7,634
+31703,33105,"New York City, NY","Cincinnati, OH",626,227.58,1298
+31703,33192,"New York City, NY","Sacramento, CA",2553,297.42,760
+31703,33195,"New York City, NY","Tampa, FL",1055,176.21,5808
+31703,33198,"New York City, NY","Kansas City, MO",1148,308.87,977
+31703,33214,"New York City, NY","San Antonio, TX",1624,296.1,932
+31703,33244,"New York City, NY","Memphis, TN",1002,259.38,641
+31703,33316,"New York City, NY","Omaha, NE",1180,297.79,408
+31703,33342,"New York City, NY","Milwaukee, WI",777,304.58,666
+31703,33485,"New York City, NY","Madison, WI",827,324.64,388
+31703,33495,"New York City, NY","New Orleans, LA",1218,223.22,2294
+31703,33541,"New York City, NY","Martha's Vineyard, MA",192,265.13,429
+31703,33570,"New York City, NY","San Diego, CA",2481,328.73,2767
+31703,33667,"New York City, NY","Norfolk, VA",318,185.65,766
+31703,33728,"New York City, NY","Pensacola, FL",1063,284.32,252
+31703,33851,"New York City, NY","Oklahoma City, OK",1374,303.24,432
+31703,34027,"New York City, NY","West Palm Beach/Palm Beach, FL",1056,214.98,7142
+31703,34057,"New York City, NY","Portland, OR",2482,321.87,1230
+31703,34262,"New York City, NY","Palm Springs, CA",2413,422.56,364
+31703,34321,"New York City, NY","Portland, ME",284,192.75,625
+31703,34492,"New York City, NY","Raleigh/Durham, NC",459,160.38,3590
+31703,34524,"New York City, NY","Richmond, VA",320,206.13,840
+31703,34570,"New York City, NY","Reno, NV",2443,342.68,322
+31703,34576,"New York City, NY","Rochester, NY",285,169.86,696
+31703,34614,"New York City, NY","Salt Lake City, UT",2022,361.84,1858
+31703,34653,"New York City, NY","Tulsa, OK",1271,282.79,258
+31703,34685,"New York City, NY","Savannah, GA",748,196.32,1264
+31703,34699,"New York City, NY","Steamboat Springs, CO",1749,373.22,207
+31703,34986,"New York City, NY","Sarasota/Bradenton, FL",1069,214.96,1156
+31703,35096,"New York City, NY","Syracuse, NY",216,170.79,361
+31703,35412,"New York City, NY","Knoxville, TN",674,229.89,481
+31703,35628,"New York City, NY","Vero Beach, FL",1010,133.41,340
+31714,31986,"Fort Myers, FL","Grand Rapids, MI",1147,230.8,257
+31714,32211,"Fort Myers, FL","Las Vegas, NV",2070,339.09,238
+31714,32244,"Fort Myers, FL","New Haven, CT",1134,97.52,259
+31714,32337,"Fort Myers, FL","Indianapolis, IN",945,238.44,504
+31714,32575,"Fort Myers, FL","Los Angeles, CA",2238,385.38,264
+31714,33105,"Fort Myers, FL","Cincinnati, OH",879,187.14,484
+31714,33198,"Fort Myers, FL","Kansas City, MO",1155,309.87,239
+31714,33342,"Fort Myers, FL","Milwaukee, WI",1183,264.25,421
+31714,33485,"Fort Myers, FL","Madison, WI",1222,206.76,273
+31714,34100,"Fort Myers, FL","Philadelphia, PA",993,229.26,763
+31714,34492,"Fort Myers, FL","Raleigh/Durham, NC",667,160.69,240
+31721,33195,"Flint, MI","Tampa, FL",1040,115.43,255
+31721,34082,"Flint, MI","Punta Gorda, FL",1111,124.09,308
+31721,34761,"Flint, MI","Sanford, FL",988,122.29,320
+31721,34986,"Flint, MI","Sarasota/Bradenton, FL",1075,119.63,213
+31823,34082,"Fort Wayne, IN","Punta Gorda, FL",986,114.07,257
+31834,32575,"Fayetteville, AR","Los Angeles, CA",1371,304.21,267
+31871,32467,"Greenville/Spartanburg, SC","Miami, FL",637,255.78,207
+31884,32211,"Spokane, WA","Las Vegas, NV",806,207.61,420
+31884,32457,"Spokane, WA","San Francisco, CA",742,202.22,436
+31884,32575,"Spokane, WA","Los Angeles, CA",962,222.78,764
+31884,33192,"Spokane, WA","Sacramento, CA",649,211.96,250
+31884,33570,"Spokane, WA","San Diego, CA",1027,193.29,340
+31884,34057,"Spokane, WA","Portland, OR",279,190.9,335
+31884,34614,"Spokane, WA","Salt Lake City, UT",546,285.3,249
+31986,32211,"Grand Rapids, MI","Las Vegas, NV",1642,203.14,342
+31986,32467,"Grand Rapids, MI","Miami, FL",1214,248.5,337
+31986,32575,"Grand Rapids, MI","Los Angeles, CA",1874,318.66,273
+31986,33195,"Grand Rapids, MI","Tampa, FL",1045,148.79,411
+31986,34082,"Grand Rapids, MI","Punta Gorda, FL",1118,127.32,368
+31986,34761,"Grand Rapids, MI","Sanford, FL",1001,114.53,289
+31986,34986,"Grand Rapids, MI","Sarasota/Bradenton, FL",1080,149.59,232
+32211,32337,"Las Vegas, NV","Indianapolis, IN",1590,232.15,780
+32211,32457,"Las Vegas, NV","San Francisco, CA",414,159.65,5675
+32211,32467,"Las Vegas, NV","Miami, FL",2174,274.68,1985
+32211,32575,"Las Vegas, NV","Los Angeles, CA",236,141.22,6554
+32211,33044,"Las Vegas, NV","Louisville, KY",1624,276.8,278
+32211,33105,"Las Vegas, NV","Cincinnati, OH",1678,227.92,621
+32211,33192,"Las Vegas, NV","Sacramento, CA",397,146.17,1715
+32211,33195,"Las Vegas, NV","Tampa, FL",1984,250.86,952
+32211,33198,"Las Vegas, NV","Kansas City, MO",1139,246.18,774
+32211,33214,"Las Vegas, NV","San Antonio, TX",1069,205.26,1052
+32211,33244,"Las Vegas, NV","Memphis, TN",1416,211.06,408
+32211,33256,"Las Vegas, NV","Mission/McAllen/Edinburg, TX",1210,139.3,304
+32211,33316,"Las Vegas, NV","Omaha, NE",1099,247.07,431
+32211,33342,"Las Vegas, NV","Milwaukee, WI",1524,250.32,544
+32211,33495,"Las Vegas, NV","New Orleans, LA",1500,230.24,559
+32211,33570,"Las Vegas, NV","San Diego, CA",258,124.2,1799
+32211,33667,"Las Vegas, NV","Norfolk, VA",2154,293.64,249
+32211,33851,"Las Vegas, NV","Oklahoma City, OK",986,237.34,407
+32211,34004,"Las Vegas, NV","Everett, WA",894,190.58,282
+32211,34057,"Las Vegas, NV","Portland, OR",763,164.12,1669
+32211,34100,"Las Vegas, NV","Philadelphia, PA",2176,286.97,1224
+32211,34492,"Las Vegas, NV","Raleigh/Durham, NC",2026,279.65,671
+32211,34524,"Las Vegas, NV","Richmond, VA",2086,278.05,271
+32211,34570,"Las Vegas, NV","Reno, NV",345,186.98,1142
+32211,34614,"Las Vegas, NV","Salt Lake City, UT",368,184.41,1150
+32211,34653,"Las Vegas, NV","Tulsa, OK",1076,226.22,270
+32211,35412,"Las Vegas, NV","Knoxville, TN",1739,261.65,201
+32244,32467,"New Haven, CT","Miami, FL",1126,111.46,277
+32244,33195,"New Haven, CT","Tampa, FL",1067,98.24,254
+32244,34027,"New Haven, CT","West Palm Beach/Palm Beach, FL",1086,102.86,295
+32337,32457,"Indianapolis, IN","San Francisco, CA",1943,306.49,538
+32337,32467,"Indianapolis, IN","Miami, FL",1020,198.6,1055
+32337,32575,"Indianapolis, IN","Los Angeles, CA",1814,294.02,933
+32337,33195,"Indianapolis, IN","Tampa, FL",840,178.81,785
+32337,33570,"Indianapolis, IN","San Diego, CA",1782,270.24,345
+32337,34082,"Indianapolis, IN","Punta Gorda, FL",916,113.72,198
+32337,34100,"Indianapolis, IN","Philadelphia, PA",588,344.42,339
+32337,34492,"Indianapolis, IN","Raleigh/Durham, NC",489,237.55,270
+32337,34614,"Indianapolis, IN","Salt Lake City, UT",1355,331.5,231
+32337,34986,"Indianapolis, IN","Sarasota/Bradenton, FL",876,184.14,313
+32441,32457,"Jackson, WY","San Francisco, CA",737,296.97,242
+32441,32575,"Jackson, WY","Los Angeles, CA",785,289.59,277
+32457,32467,"San Francisco, CA","Miami, FL",2585,320.0,1987
+32457,32575,"San Francisco, CA","Los Angeles, CA",376,163.9,16254
+32457,33105,"San Francisco, CA","Cincinnati, OH",2036,316.22,316
+32457,33195,"San Francisco, CA","Tampa, FL",2393,339.89,625
+32457,33198,"San Francisco, CA","Kansas City, MO",1499,315.58,442
+32457,33214,"San Francisco, CA","San Antonio, TX",1482,275.26,439
+32457,33316,"San Francisco, CA","Omaha, NE",1433,276.29,264
+32457,33342,"San Francisco, CA","Milwaukee, WI",1845,287.92,276
+32457,33495,"San Francisco, CA","New Orleans, LA",1911,300.99,675
+32457,33570,"San Francisco, CA","San Diego, CA",447,151.54,6064
+32457,34057,"San Francisco, CA","Portland, OR",569,183.6,2672
+32457,34100,"San Francisco, CA","Philadelphia, PA",2522,339.94,1344
+32457,34262,"San Francisco, CA","Palm Springs, CA",421,198.71,825
+32457,34489,"San Francisco, CA","Bend/Redmond, OR",477,213.85,258
+32457,34492,"San Francisco, CA","Raleigh/Durham, NC",2400,344.08,779
+32457,34524,"San Francisco, CA","Richmond, VA",2449,281.41,228
+32457,34570,"San Francisco, CA","Reno, NV",192,219.29,315
+32457,34614,"San Francisco, CA","Salt Lake City, UT",599,207.87,1809
+32457,34689,"San Francisco, CA","Santa Barbara, CA",263,214.44,359
+32467,32575,"Miami, FL","Los Angeles, CA",2343,354.21,3581
+32467,33044,"Miami, FL","Louisville, KY",910,192.01,463
+32467,33105,"Miami, FL","Cincinnati, OH",948,195.67,934
+32467,33192,"Miami, FL","Sacramento, CA",2552,333.25,294
+32467,33195,"Miami, FL","Tampa, FL",204,189.62,750
+32467,33198,"Miami, FL","Kansas City, MO",1251,247.2,670
+32467,33214,"Miami, FL","San Antonio, TX",1145,229.48,496
+32467,33244,"Miami, FL","Memphis, TN",859,226.43,390
+32467,33316,"Miami, FL","Omaha, NE",1393,279.8,266
+32467,33342,"Miami, FL","Milwaukee, WI",1258,239.09,391
+32467,33495,"Miami, FL","New Orleans, LA",674,178.82,1030
+32467,33570,"Miami, FL","San Diego, CA",2269,307.82,757
+32467,33667,"Miami, FL","Norfolk, VA",812,199.83,437
+32467,33728,"Miami, FL","Pensacola, FL",530,195.18,327
+32467,33933,"Miami, FL","Worcester, MA",1232,180.73,201
+32467,34057,"Miami, FL","Portland, OR",2700,284.77,430
+32467,34100,"Miami, FL","Philadelphia, PA",1013,193.87,2864
+32467,34492,"Miami, FL","Raleigh/Durham, NC",700,160.74,1652
+32467,34524,"Miami, FL","Richmond, VA",826,169.86,626
+32467,34576,"Miami, FL","Rochester, NY",1203,194.23,320
+32467,34614,"Miami, FL","Salt Lake City, UT",2088,331.78,814
+32467,35096,"Miami, FL","Syracuse, NY",1217,225.78,280
+32467,35249,"Miami, FL","Tallahassee, FL",402,242.03,329
+32467,35412,"Miami, FL","Knoxville, TN",724,169.49,394
+32575,33044,"Los Angeles, CA","Louisville, KY",1843,302.27,346
+32575,33105,"Los Angeles, CA","Cincinnati, OH",1900,327.84,558
+32575,33192,"Los Angeles, CA","Sacramento, CA",404,185.68,4730
+32575,33195,"Los Angeles, CA","Tampa, FL",2158,326.08,1050
+32575,33198,"Los Angeles, CA","Kansas City, MO",1363,268.23,1030
+32575,33214,"Los Angeles, CA","San Antonio, TX",1211,222.04,1219
+32575,33244,"Los Angeles, CA","Memphis, TN",1619,284.53,465
+32575,33264,"Los Angeles, CA","Medford, OR",659,180.76,299
+32575,33316,"Los Angeles, CA","Omaha, NE",1330,261.46,472
+32575,33342,"Los Angeles, CA","Milwaukee, WI",1756,297.25,392
+32575,33485,"Los Angeles, CA","Madison, WI",1687,320.0,238
+32575,33495,"Los Angeles, CA","New Orleans, LA",1670,270.39,1274
+32575,33667,"Los Angeles, CA","Norfolk, VA",2371,338.75,338
+32575,33851,"Los Angeles, CA","Oklahoma City, OK",1187,272.06,507
+32575,34004,"Los Angeles, CA","Everett, WA",1008,218.76,232
+32575,34027,"Los Angeles, CA","West Palm Beach/Palm Beach, FL",2330,389.69,333
+32575,34057,"Los Angeles, CA","Portland, OR",859,185.96,4033
+32575,34100,"Los Angeles, CA","Philadelphia, PA",2402,330.52,1934
+32575,34252,"Los Angeles, CA","Pasco/Kennewick/Richland, WA",871,188.7,249
+32575,34314,"Los Angeles, CA","Provo, UT",569,108.19,665
+32575,34433,"Los Angeles, CA","Santa Rosa, CA",433,170.92,622
+32575,34489,"Los Angeles, CA","Bend/Redmond, OR",751,201.75,339
+32575,34492,"Los Angeles, CA","Raleigh/Durham, NC",2239,313.8,957
+32575,34524,"Los Angeles, CA","Richmond, VA",2304,323.29,330
+32575,34570,"Los Angeles, CA","Reno, NV",415,167.8,1273
+32575,34614,"Los Angeles, CA","Salt Lake City, UT",590,217.19,3307
+32575,34653,"Los Angeles, CA","Tulsa, OK",1283,248.9,350
+32575,34685,"Los Angeles, CA","Savannah, GA",2152,381.9,251
+32575,35412,"Los Angeles, CA","Knoxville, TN",1949,340.48,246
+33044,33195,"Louisville, KY","Tampa, FL",729,198.57,339
+33105,33195,"Cincinnati, OH","Tampa, FL",776,157.01,698
+33105,34082,"Cincinnati, OH","Punta Gorda, FL",850,99.75,217
+33105,34100,"Cincinnati, OH","Philadelphia, PA",507,365.89,255
+33105,34614,"Cincinnati, OH","Salt Lake City, UT",1450,362.37,238
+33105,34986,"Cincinnati, OH","Sarasota/Bradenton, FL",812,134.71,244
+33192,33198,"Sacramento, CA","Kansas City, MO",1442,242.67,228
+33192,33570,"Sacramento, CA","San Diego, CA",480,154.94,2177
+33192,34057,"Sacramento, CA","Portland, OR",479,181.92,778
+33192,34262,"Sacramento, CA","Palm Springs, CA",439,201.56,232
+33192,34614,"Sacramento, CA","Salt Lake City, UT",532,242.45,456
+33195,33198,"Tampa, FL","Kansas City, MO",1048,227.87,472
+33195,33214,"Tampa, FL","San Antonio, TX",972,254.74,298
+33195,33244,"Tampa, FL","Memphis, TN",655,197.94,243
+33195,33342,"Tampa, FL","Milwaukee, WI",1075,247.18,342
+33195,33495,"Tampa, FL","New Orleans, LA",488,179.92,502
+33195,33570,"Tampa, FL","San Diego, CA",2087,258.14,444
+33195,33667,"Tampa, FL","Norfolk, VA",724,155.57,342
+33195,34057,"Tampa, FL","Portland, OR",2497,275.92,246
+33195,34100,"Tampa, FL","Philadelphia, PA",920,190.84,1654
+33195,34492,"Tampa, FL","Raleigh/Durham, NC",587,165.95,770
+33195,34524,"Tampa, FL","Richmond, VA",732,161.19,314
+33195,34576,"Tampa, FL","Rochester, NY",1079,180.71,258
+33195,34614,"Tampa, FL","Salt Lake City, UT",1888,329.26,379
+33195,35096,"Tampa, FL","Syracuse, NY",1111,157.6,277
+33195,35412,"Tampa, FL","Knoxville, TN",550,142.05,283
+33198,33214,"Kansas City, MO","San Antonio, TX",706,248.32,224
+33198,33495,"Kansas City, MO","New Orleans, LA",690,281.43,240
+33198,33570,"Kansas City, MO","San Diego, CA",1334,266.7,384
+33198,34057,"Kansas City, MO","Portland, OR",1482,241.65,332
+33198,34100,"Kansas City, MO","Philadelphia, PA",1038,296.5,345
+33198,34492,"Kansas City, MO","Raleigh/Durham, NC",904,234.87,258
+33198,34614,"Kansas City, MO","Salt Lake City, UT",920,312.33,321
+33214,33495,"San Antonio, TX","New Orleans, LA",494,227.96,229
+33214,33570,"San Antonio, TX","San Diego, CA",1129,267.79,372
+33214,34100,"San Antonio, TX","Philadelphia, PA",1496,302.87,246
+33214,34614,"San Antonio, TX","Salt Lake City, UT",1087,321.55,274
+33342,34100,"Milwaukee, WI","Philadelphia, PA",690,288.36,236
+33495,33570,"New Orleans, LA","San Diego, CA",1599,293.97,303
+33495,34057,"New Orleans, LA","Portland, OR",2050,265.41,238
+33495,34100,"New Orleans, LA","Philadelphia, PA",1089,268.7,564
+33495,34492,"New Orleans, LA","Raleigh/Durham, NC",779,186.54,332
+33495,34614,"New Orleans, LA","Salt Lake City, UT",1428,337.43,272
+33570,33667,"San Diego, CA","Norfolk, VA",2330,285.76,341
+33570,34057,"San Diego, CA","Portland, OR",933,204.88,1175
+33570,34100,"San Diego, CA","Philadelphia, PA",2370,324.99,712
+33570,34433,"San Diego, CA","Santa Rosa, CA",508,196.89,224
+33570,34492,"San Diego, CA","Raleigh/Durham, NC",2193,282.66,366
+33570,34570,"San Diego, CA","Reno, NV",488,192.56,466
+33570,34614,"San Diego, CA","Salt Lake City, UT",626,201.78,1112
+34027,34100,"West Palm Beach/Palm Beach, FL","Philadelphia, PA",951,247.63,866
+34057,34100,"Portland, OR","Philadelphia, PA",2406,320.06,299
+34057,34262,"Portland, OR","Palm Springs, CA",873,239.1,433
+34057,34570,"Portland, OR","Reno, NV",444,199.7,263
+34057,34614,"Portland, OR","Salt Lake City, UT",630,195.64,751
+34100,34492,"Philadelphia, PA","Raleigh/Durham, NC",337,210.48,735
+34100,34614,"Philadelphia, PA","Salt Lake City, UT",1927,364.03,402
+34100,34685,"Philadelphia, PA","Savannah, GA",630,230.52,334
+34100,34986,"Philadelphia, PA","Sarasota/Bradenton, FL",957,238.84,294
+34492,34614,"Raleigh/Durham, NC","Salt Lake City, UT",1824,352.54,308
+34761,35412,"Sanford, FL","Knoxville, TN",511,90.05,334

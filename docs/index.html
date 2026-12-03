@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hub or Spoke? Exploring the U.S. Domestic Airline Network</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="standin-banner" class="banner" hidden></div>
+
+    <header class="page-header">
+      <p class="kicker">Information Visualization · Final Project</p>
+      <h1>Hub or Spoke?</h1>
+      <p class="lede">
+        If you fly in the U.S., you've probably connected through Atlanta, Charlotte or
+        Dallas–Fort Worth. Some airlines send most of their traffic through one hub; others fly
+        point-to-point. Use these views to find the biggest hubs, see where you can fly
+        nonstop and what those trips cost, and compare how much each airline depends on one
+        airport.
+      </p>
+    </header>
+
+    <div class="statusbar" role="region" aria-label="Current selection">
+      <p id="status" role="status" aria-live="polite">Loading data…</p>
+      <button id="reset" type="button" class="btn">Reset</button>
+    </div>
+
+    <main class="grid">
+      <!-- ① Map -->
+      <section class="panel span-8" aria-labelledby="map-title">
+        <h2 id="map-title"><span class="num">①</span> U.S. airport map</h2>
+        <p class="hint" id="map-hint">
+          Circle area = passengers. Click a circle to select an airport and draw its nonstop
+          routes (line width = route passengers).
+        </p>
+        <svg id="map" viewBox="0 0 975 610" role="img"
+             aria-label="Map of U.S. airports sized by passengers"></svg>
+        <p class="legend" id="map-legend"></p>
+      </section>
+
+      <!-- ② Ranking -->
+      <section class="panel span-4" aria-labelledby="rank-title">
+        <div class="panel-head">
+          <h2 id="rank-title"><span class="num">②</span> Top 20 airports</h2>
+          <div class="toggle" role="group" aria-label="Ranking metric">
+            <button type="button" class="tbtn" data-metric="pax" aria-pressed="true">Passengers</button>
+            <button type="button" class="tbtn" data-metric="dest" aria-pressed="false">Destinations</button>
+          </div>
+        </div>
+        <p class="hint">Common baseline for exact comparison. Click a bar to select.</p>
+        <svg id="ranking" viewBox="0 0 420 640" role="img"
+             aria-label="Top 20 airports ranked"></svg>
+      </section>
+
+      <!-- ★ NEW: connection finder (not in the proposal) -->
+      <section class="panel span-12 new-feature" aria-labelledby="finder-title">
+        <div class="panel-head">
+          <h2 id="finder-title"><span class="num">★</span> Connection finder
+            <span class="badge">New, not in proposal</span></h2>
+        </div>
+        <p class="hint">
+          No nonstop? Pick a start and end airport to see which hubs connect them with one stop.
+          Bar length = passengers on the thinner of the two legs (the bottleneck); the label
+          shows how much longer the trip is than flying direct. Click a hub to trace it on the map.
+        </p>
+        <div class="finder-controls">
+          <label>From <input id="from" list="airport-list" placeholder="e.g. CMH" autocomplete="off" /></label>
+          <label>To <input id="to" list="airport-list" placeholder="e.g. PDX" autocomplete="off" /></label>
+          <button id="swap" type="button" class="btn small" aria-label="Swap from and to">⇄</button>
+          <button id="clear-trip" type="button" class="btn small">Clear trip</button>
+          <span class="examples">Try:
+            <button type="button" class="linkbtn" data-trip="CMH-PDX">CMH → PDX</button>
+            <button type="button" class="linkbtn" data-trip="BOI-BOS">BOI → BOS</button>
+          </span>
+          <datalist id="airport-list"></datalist>
+        </div>
+        <p id="finder-summary" class="finder-summary"></p>
+        <svg id="finder" viewBox="0 0 975 300" role="img"
+             aria-label="Hubs that connect the chosen airports"></svg>
+      </section>
+
+      <!-- ③ Hub dependence -->
+      <section class="panel span-5" aria-labelledby="air-title">
+        <h2 id="air-title"><span class="num">③</span> Hub dependence by airline</h2>
+        <p class="hint">
+          Share of each airline's passengers on flights touching its busiest airport. Click an
+          airline to filter ①, ② and ④. Outlined: airline whose hub is the selected airport.
+        </p>
+        <svg id="airlines" viewBox="0 0 520 470" role="img"
+             aria-label="Airlines ranked by hub dependence"></svg>
+      </section>
+
+      <!-- ④ Fares -->
+      <section class="panel span-7" aria-labelledby="fare-title">
+        <h2 id="fare-title"><span class="num">④</span> Fares vs. distance</h2>
+        <p class="hint" id="fare-hint">
+          One dot per city-pair market. Dashed line = national fare-vs-distance fit; dots far above
+          it are expensive for their distance. Click a dot to show that route on the map.
+        </p>
+        <svg id="fares" viewBox="0 0 700 470" role="img"
+             aria-label="Average fare against distance by market"></svg>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p id="data-note"></p>
+      <p>
+        Sources: U.S. DOT / BTS TranStats, T-100 Domestic Segment; DOT Consumer Airline Fare
+        Report, Table 1; BTS Master Coordinate table; state boundaries from us-atlas.
+        Built with D3 v7 and topojson-client (licenses in <code>vendor/</code>).
+        Passengers are counted per flight segment, so a connecting traveler is counted twice.
+        Regional airlines (e.g. SkyWest, Endeavor) appear under their own codes.
+      </p>
+    </footer>
+
+    <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+    <script src="vendor/d3.v7.9.0.min.js"></script>
+    <script src="vendor/topojson-client.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
