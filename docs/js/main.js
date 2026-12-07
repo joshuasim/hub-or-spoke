@@ -81,8 +81,27 @@ async function main() {
       if (f) parts.push(`Market: <b>${f.city1.split(',')[0]} ↔ ${f.city2.split(',')[0]}</b>`);
     }
     if (trip) parts.push(`Trip: <b>${s.tripFrom} → ${s.tripTo}</b>${s.tripHub ? ` via ${s.tripHub}` : ''}`);
+    // a small × after each active selection clears just that one
+    const x = (what, label) => ` <button type="button" class="xbtn" data-clear="${what}" aria-label="Clear ${label}" title="Clear ${label}">×</button>`;
+    if (s.selectedAirport) parts[0] += x('airport', 'airport');
+    if (s.selectedCarrier) parts[1] += x('airline', 'airline');
+    parts.forEach((p, i) => {
+      if (p.startsWith('Market:')) parts[i] += x('market', 'fare market');
+      if (p.startsWith('Trip:')) parts[i] += x('trip', 'trip');
+    });
     d3.select('#status').html(parts.join(' · '));
   }
+
+  const CLEAR = {
+    airport: { selectedAirport: null },
+    airline: { selectedCarrier: null },
+    market: { selectedMarket: null },
+    trip: { tripFrom: null, tripTo: null, tripHub: null },
+  };
+  d3.select('#status').on('click', (event) => {
+    const what = event.target.closest('[data-clear]')?.dataset.clear;
+    if (what) set(CLEAR[what]);
+  });
   subscribe(render);
   render(state);
 }

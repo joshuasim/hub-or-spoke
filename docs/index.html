@@ -54,11 +54,10 @@
              aria-label="Top 20 airports ranked"></svg>
       </section>
 
-      <!-- ★ NEW: connection finder (not in the proposal) -->
+      <!-- ★ Connection finder -->
       <section class="panel span-12 new-feature" aria-labelledby="finder-title">
         <div class="panel-head">
-          <h2 id="finder-title"><span class="num">★</span> Connection finder
-            <span class="badge">New, not in proposal</span></h2>
+          <h2 id="finder-title"><span class="num">★</span> Connection finder</h2>
         </div>
         <p class="hint">
           No nonstop? Pick a start and end airport to see which hubs connect them with one stop.
@@ -67,12 +66,12 @@
         </p>
         <div class="finder-controls">
           <label>From <input id="from" list="airport-list" placeholder="e.g. CMH" autocomplete="off" /></label>
-          <label>To <input id="to" list="airport-list" placeholder="e.g. PDX" autocomplete="off" /></label>
+          <label>To <input id="to" list="airport-list" placeholder="e.g. MYR" autocomplete="off" /></label>
           <button id="swap" type="button" class="btn small" aria-label="Swap from and to">⇄</button>
           <button id="clear-trip" type="button" class="btn small">Clear trip</button>
           <span class="examples">Try:
+            <button type="button" class="linkbtn" data-trip="CMH-MYR">CMH → MYR</button>
             <button type="button" class="linkbtn" data-trip="CMH-PDX">CMH → PDX</button>
-            <button type="button" class="linkbtn" data-trip="BOI-BOS">BOI → BOS</button>
           </span>
           <datalist id="airport-list"></datalist>
         </div>
@@ -119,6 +118,13 @@
 
     <script src="vendor/d3.v7.9.0.min.js"></script>
     <script src="vendor/topojson-client.min.js"></script>
+    <script>
+      // Opened by double-clicking? Browsers block modules and data on file:// pages.
+      if (location.protocol === 'file:') {
+        document.getElementById('status').textContent =
+          'This page must be opened through a local server: in VS Code, right-click docs/index.html → "Open with Live Server". (Double-clicking the file won\'t load the data.)';
+      }
+    </script>
     <script type="module" src="js/main.js"></script>
   </body>
 </html>

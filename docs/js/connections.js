@@ -1,4 +1,4 @@
-// ★ NEW (not in the proposal): one-stop connection finder.
+// ★ One-stop connection finder.
 // Answers the scenario question directly: "why do I always connect through Charlotte?"
 import { fmt, fmtM, pct, accessible } from './util.js';
 

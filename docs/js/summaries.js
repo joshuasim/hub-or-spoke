@@ -129,7 +129,7 @@ export function milesBetween(model, x, y) {
   return d3.geoDistance([a.lon, a.lat], [b.lon, b.lat]) * MILES_PER_RADIAN;
 }
 
-// ★ NEW: one-stop connections from -> hub -> to.
+// ★ One-stop connections from -> hub -> to.
 // A hub qualifies if both legs are nonstop routes in the data. Bottleneck =
 // passengers on the thinner leg; detour = extra distance vs. flying direct.
 export function connections(model, from, to, carrier) {
