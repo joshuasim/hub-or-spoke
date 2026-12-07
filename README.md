@@ -1,75 +1,120 @@
 # Hub or Spoke? Exploring the U.S. Domestic Airline Network
 
-Information Visualization final project. Interactive D3 site published on GitHub Pages from the `docs/` folder.
+An interactive visualization of every U.S. domestic nonstop flight segment in 2025. It shows which airports
+act as hubs, where you can fly nonstop from any airport and what those trips cost, which airlines route most
+of their traffic through a single airport, and how to connect between two airports with one stop.
 
-## Run it locally
-1. Open this folder in VS Code and right-click `docs/index.html` → **Open with Live Server**
-   (same as the assignments; double-clicking the file won't load the data).
-2. To rebuild the data: put the raw downloads in `data_raw/` and run `python3 prepare_data.py`
-   (needs pandas). It writes the small CSVs in `docs/data/`.
+Built with D3.js for the Information Visualization final project. The site is static and runs on GitHub Pages
+from the `docs/` folder.
 
-## Publish on GitHub Pages
-Push the repo, then go to Settings → Pages → *Deploy from a branch* → `main` / `/docs`.
+## What you can do
 
-## ⚠ Before presenting: swap in the real data
-The site currently runs on **stand-in data** (T-100 *All Carriers*, Jan–Aug 2026), and a yellow banner
-at the top says so. The proposal uses full-year **2025, U.S. carriers**. Put these in `data_raw/` and rerun
-`prepare_data.py`. The banner disappears once both files are loaded:
-- T-100 Domestic Segment (U.S. Carriers), 2025, all months. **Must include `ORIGIN_CITY_MARKET_ID`
-  and `DEST_CITY_MARKET_ID`** (needed to match fares). Leave the file names as BTS gives them
-  (`T_T100D_SEGMENT_US_CARRIER...`).
-- DOT Consumer Airline Fare Report, Table 1, filtered to 2025, exported as CSV.
-- `T_MASTER_CORD.csv` (BTS airport coordinates; already downloaded).
+| View | What it shows | Interaction |
+|---|---|---|
+| ① U.S. airport map | Airports as circles sized by passengers; nonstop routes as lines sized by route passengers | Click an airport to draw its routes; hover for details |
+| ② Top 20 airports | Airports ranked by passengers or by number of nonstop destinations | Toggle the metric; click a bar to select that airport |
+| ③ Hub dependence | Share of each airline's passengers on flights touching its busiest airport | Click an airline to filter the map, ranking and fares to its network |
+| ④ Fares vs. distance | Average 2025 fare for each city-pair market, with a national fare-vs-distance trend line | Click a dot to show that route on the map |
+| ★ Connection finder | Every hub linking two airports with one stop, ranked by passengers on the thinner leg, with the extra distance compared with flying direct | Enter a From and To airport; click a hub to trace its path on the map |
 
-After the swap, recheck the example trips in `index.html` (`data-trip="CMH-PDX"`, `"BOI-BOS"`):
-they should be pairs with **no** nonstop in 2025.
-
-## Code structure (matches proposal §4.5)
-| File | Job |
-|---|---|
-| `prepare_data.py` | filter CLASS F with passengers > 0, sum months, ≥52-departure route rule, airport totals, hub share, fares by city market, coordinates |
-| `docs/js/main.js` | load data, wire events, re-render all views when state changes, status line |
-| `docs/js/state.js` | the one shared state: `selectedAirport`, `selectedCarrier`, `rankMetric`, `selectedMarket`, plus trip fields |
-| `docs/js/summaries.js` | filter + re-total (airport totals per airline, route partners, fare markets, **one-stop connections**) |
-| `docs/js/map.js` | ① map: circles, route lines, airline network, fare-market route, trip paths |
-| `docs/js/ranking.js` | ② top-20 bars, metric toggle, extra row for a selected airport outside the top 20 |
-| `docs/js/airlines.js` | ③ hub-dependence bars |
-| `docs/js/fares.js` | ④ fare scatter + national reference line |
-| `docs/js/connections.js` | ★ **NEW** connection finder |
-
-Linked interactions (proposal §4.4): (a) airport click in ① or ② → highlight in both, routes on ①,
-its markets in ④, outline its airline in ③; (b) airline click in ③ → filters ①, ② and ④;
-(c) fare dot in ④ → that route on ①. Reset clears everything. All marks are keyboard-focusable
+All views are linked. Selecting an airport highlights it in the map and ranking, loads its fare markets, and
+outlines any airline that uses it as its main hub. The status bar at the top shows the current selection; the
+× next to an item clears it, and **Reset** clears everything. Every mark can be reached with the keyboard
 (Tab, then Enter).
 
-## ★ What's new compared with the proposal, and why
-**Connection finder (green-bordered panel under the map, labeled "New, not in proposal").**
-Pick a From and To airport (or select an airport on the map, then type a To). The panel lists every hub
-that connects them with one stop. Bar length = passengers on the thinner leg (the bottleneck). The label
-gives the extra distance compared with flying direct and which airline(s) fly each leg. The map draws the
-paths through the top 8 hubs; click a hub bar to emphasize its path.
+## Running it locally
 
-Why we added it:
-1. **It answers the question our scenario actually asks.** Maya wonders *why she keeps connecting
-   through Charlotte.* The four proposed views show that hubs exist; the finder shows *which* hub serves
-   her own trip and how much of a detour it is. Task 2 ("where can I fly from here?") becomes
-   "how do I get there if I can't fly nonstop?"
-2. **It sets us apart from Assignment 6.** That homework was an airline bar chart → route map →
-   city chart. Our core views share that "click a bar, filter the map" pattern. The finder is a different kind
-   of interaction: two inputs, a computed result, and a path on the map. Classmates rating the demos haven't
-   seen it.
-3. **It adds a new linked interaction.** Finder ↔ map (choose a hub → its path is emphasized), and it
-   respects the airline filter from ③ (select Delta → only Delta-operated connections).
+The page loads its data over HTTP, so it won't work if you double-click `index.html`. Use either:
 
-Known limit: regional airlines (e.g. PSA, SkyWest) are separate operating carriers in T-100, so
-"same airline on both legs" can miss trips like PSA→American that are really one American itinerary.
-We show the operating carriers on each leg and note this.
+- **VS Code:** open this folder, right-click `docs/index.html`, and choose **Open with Live Server**
+  (install the Live Server extension by Ritwick Dey if the option isn't there).
+- **Terminal:**
+  ```
+  cd docs
+  python3 -m http.server 8000
+  ```
+  then open http://localhost:8000.
 
-Other changes to mention in the final report:
-- Coordinates come from the **BTS Master Coordinate table** instead of OpenFlights (better coverage of small airports).
-- The minimum-departure rule is applied **per direction** (≥ 52 departures one way).
-- Alaska/Hawaii routes are drawn as straight lines because those states are insets on the AlbersUsa map.
+## Publishing
 
-## Libraries & sources (acknowledged per project rules)
-D3 v7.9.0 (ISC), topojson-client 3.1.0 (ISC), us-atlas 3.0.1 state boundaries (ISC). Licenses in `docs/vendor/`.
-Data: U.S. DOT / BTS TranStats; DOT Consumer Airline Fare Report. Code drafted with AI assistance and reviewed by the team (see proposal §4.6).
+In the repository settings, go to **Pages**, choose **Deploy from a branch**, select `main` and `/docs`,
+and leave the custom domain empty. The site appears at `https://<username>.github.io/<repo>/`.
+
+## Data
+
+| Source | Used for |
+|---|---|
+| [BTS TranStats](https://www.transtats.bts.gov/Tables.asp?QO_VQ=EED), T-100 Domestic Segment (U.S. Carriers), Jan–Dec 2025 | Passengers, departures, seats and distance per carrier, route and month |
+| [DOT Consumer Airfare Report](https://www.transportation.gov/policy/aviation-policy/domestic-airline-consumer-airfare-report), Table 1, 2025 | Average fares for the 1,000 largest city-pair markets in the contiguous U.S. |
+| BTS Master Coordinate table (`T_MASTER_CORD`) | Airport names, cities and coordinates |
+| [us-atlas](https://github.com/topojson/us-atlas) | U.S. state boundaries for the map |
+
+### How the data is prepared
+
+`prepare_data.py` turns the raw downloads in `data_raw/` into the small files the site loads from
+`docs/data/`. It:
+
+1. keeps scheduled passenger service (`CLASS = F`) with at least one passenger;
+2. adds up passengers and departures across months and aircraft types;
+3. counts a nonstop route only if it has at least 52 departures in one direction over the year (about weekly
+   service), which removes one-off flights such as diversions;
+4. totals each airport's departing and arriving passengers and counts its nonstop destinations;
+5. finds each airline's busiest airport and the share of its passengers on flights touching it;
+6. averages each market's four quarterly fares and links markets to airports by city-market ID;
+7. attaches coordinates from the BTS coordinate table.
+
+To rebuild the data, place the raw files in `data_raw/` (see `data_raw/README.md`) and run:
+
+```
+pip install pandas
+python3 prepare_data.py
+```
+
+The script prints a summary and writes `airports.csv`, `routes.csv`, `airlines.csv`, `fares.csv` and
+`meta.json` to `docs/data/`. The raw files are not committed to the repository.
+
+### Things to know when reading the charts
+
+- Passengers are counted per flight segment. Someone connecting in Atlanta is counted on both legs, so airport
+  totals are not unique travelers.
+- T-100 records the airline that operates the flight. Regional carriers such as SkyWest (OO), Envoy (MQ) and
+  PSA (OH) appear under their own codes, so the hub-dependence chart shows only the 13 airlines that sell their
+  own tickets.
+- Fares are averages for city markets (New York includes JFK, LGA and EWR), include connecting itineraries, and
+  cover only the largest markets in the 48 contiguous states. Airports outside those markets show no fare dots.
+- Airports in Puerto Rico and the U.S. Virgin Islands fall outside the map projection. They still appear in the
+  ranking and the connection finder.
+- Routes to Alaska and Hawaii are drawn as straight lines because those states sit in insets on the map.
+- The connection finder uses any airline on each leg, so it lists possible one-stop paths, not bookable
+  itineraries.
+
+## Project structure
+
+```
+prepare_data.py        raw downloads → docs/data/
+data_raw/              raw BTS and DOT files (not committed)
+docs/
+  index.html           page layout
+  styles.css
+  data/                processed CSVs, map boundaries, meta.json
+  js/
+    main.js            loads data, wires events, re-renders all views on each change
+    state.js           the shared selection state
+    summaries.js       filtering and totals (airport totals, routes, fare markets, connections)
+    map.js             ① map
+    ranking.js         ② top-20 ranking
+    airlines.js        ③ hub dependence
+    fares.js           ④ fares vs. distance
+    connections.js     ★ connection finder
+    util.js            number formats, tooltip, keyboard access
+  vendor/              D3, topojson-client and their licenses
+```
+
+## Credits
+
+- [D3.js](https://d3js.org) v7.9.0 (ISC License)
+- [topojson-client](https://github.com/topojson/topojson-client) 3.1.0 (ISC License)
+- [us-atlas](https://github.com/topojson/us-atlas) 3.0.1 (ISC License)
+
+License files are in `docs/vendor/`. Code was drafted with AI assistance; the team chose the design,
+encodings and data rules, checked the processed totals against the raw data, and tested every interaction.
